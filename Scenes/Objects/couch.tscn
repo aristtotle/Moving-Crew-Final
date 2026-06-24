@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://l5mks8kc2nk7"]
+
+[ext_resource type="Script" uid="uid://bhwv7mhjvqd8h" path="res://Scripts/Objects/couch.gd" id="1_88fob"]
+[ext_resource type="ArrayMesh" uid="uid://cys8fgujhvtbv" path="res://Assets/Objects/OBJ format/loungeSofa.obj" id="2_ktce4"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_ktce4"]
+friction = 2.5
+rough = true
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_ktce4"]
+points = PackedVector3Array(-0.89442, 0.24102736, -0.0077777803, -0.10980786, 0.45999998, 0.39964157, -0.029397503, 0.37, 0.39653888, -0.97172034, 0, 0.40544802, -0.023449026, 0.00734769, 0.02, -0.8701921, 0.45999998, 0.39964157, -0.020222222, 0.35811087, 0.04811086, -0.008279602, -5.551115e-17, 0.40544802, -0.95655096, 0.00734769, 0.02, -0.9506025, 0.37, 0.065500565, -0.08557993, 0.47444442, 0.3188569, -0.08557993, 0.24102736, -0.0077777803, -0.89442, 0.47444442, 0.3188569, -0.9506025, 0.37, 0.39653888, -0.95655096, 0.32809865, 0.02, -0.023449026, 0.32809865, 0.02, -0.9597777, 0.35811087, 0.04811086, -0.029397503, 0.37, 0.065500565)
+
+[sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_88fob"]
+properties/0/path = NodePath(".:position")
+properties/0/spawn = true
+properties/0/replication_mode = 1
+properties/1/path = NodePath(".:rotation")
+properties/1/spawn = true
+properties/1/replication_mode = 1
+properties/2/path = NodePath(".:linear_velocity")
+properties/2/spawn = false
+properties/2/replication_mode = 1
+properties/3/path = NodePath(".:angular_velocity")
+properties/3/spawn = false
+properties/3/replication_mode = 1
+
+[node name="Couch" type="RigidBody3D" unique_id=1868567611 groups=["grabbable"]]
+physics_interpolation_mode = 2
+mass = 80.0
+physics_material_override = SubResource("PhysicsMaterial_ktce4")
+script = ExtResource("1_88fob")
+weight_class = "heavy"
+hold_force = 20.0
+durability = 10.0
+damage_scale = 0.08
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1090324990]
+transform = Transform3D(3.0072901, 0, 0, 0, 2.8, 0, 0, 0, 3.404624, 0, 0, 0)
+mesh = ExtResource("2_ktce4")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=779012204]
+transform = Transform3D(3.0072901, 0, 0, 0, 2.8, 0, 0, 0, 3.404624, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_ktce4")
+
+[node name="AnchorL" type="Marker3D" parent="." unique_id=1068106036 groups=["grab_anchor"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.146, 0.722)
+
+[node name="AnchorR" type="Marker3D" parent="." unique_id=1508304691 groups=["grab_anchor"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.949, 0.145, 0.722)
+
+[node name="MultiplayerSynchronizer" type="MultiplayerSynchronizer" parent="." unique_id=306603810]
+replication_config = SubResource("SceneReplicationConfig_88fob")

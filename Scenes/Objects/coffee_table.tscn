@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://um23svxkmtlp"]
+
+[ext_resource type="ArrayMesh" uid="uid://dyur257pnlgjo" path="res://Assets/Objects/OBJ format/tableCoffeeGlass.obj" id="1_hjvh3"]
+[ext_resource type="Script" uid="uid://sf54v0w25tph" path="res://Scripts/Objects/coffee_table.gd" id="1_rrkh3"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_rrkh3"]
+points = PackedVector3Array(0.44928756, 0.22999999, 0.2936494, -0.19064982, -1.3877788e-17, -0.096350595, -0.18835326, 0.22999999, -0.094951, -0.19064982, -2.7755576e-17, 0.295049, 0.4515841, -1.3877788e-17, -0.096350595, 0.4515841, -2.7755576e-17, 0.295049, 0.44928756, 0.22999999, -0.094951, -0.18835326, 0.22999999, 0.2936494)
+
+[sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_rrkh3"]
+properties/0/path = NodePath(".:position")
+properties/0/spawn = true
+properties/0/replication_mode = 1
+properties/1/path = NodePath(".:rotation")
+properties/1/spawn = true
+properties/1/replication_mode = 1
+properties/2/path = NodePath(".:linear_velocity")
+properties/2/spawn = true
+properties/2/replication_mode = 1
+properties/3/path = NodePath(".:angular_velocity")
+properties/3/spawn = true
+properties/3/replication_mode = 1
+
+[node name="CoffeeTable" type="RigidBody3D" unique_id=1266592061]
+mass = 40.0
+script = ExtResource("1_rrkh3")
+durability = 1.5
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1159671489]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+mesh = ExtResource("1_hjvh3")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=705489737]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_rrkh3")
+
+[node name="AnchorL" type="Marker3D" parent="." unique_id=1063968974 groups=["grab_anchor"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3882571, 0, 0.30313694)
+
+[node name="AnchorR" type="Marker3D" parent="." unique_id=468057519 groups=["grab_anchor"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5996133, 0, 0.26682895)
+
+[node name="MultiplayerSynchronizer" type="MultiplayerSynchronizer" parent="." unique_id=761992507]
+replication_config = SubResource("SceneReplicationConfig_rrkh3")

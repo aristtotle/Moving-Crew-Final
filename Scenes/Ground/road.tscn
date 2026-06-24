@@ -1,0 +1,220 @@
+[gd_scene format=3 uid="uid://bfwxoso28nnqp"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_wat05"]
+size = Vector2(18.685, 2000)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ch3vt"]
+albedo_color = Color(0.2231029, 0.2231029, 0.22310287, 1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_ch3vt"]
+size = Vector2(1, 6)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_splux"]
+albedo_color = Color(0.8346143, 0.8346143, 0.8346143, 1)
+
+[node name="Road" type="StaticBody3D" unique_id=634717572]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=984260177]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001, 0)
+mesh = SubResource("PlaneMesh_wat05")
+surface_material_override/0 = SubResource("StandardMaterial3D_ch3vt")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=1882158448]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, 0)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="." unique_id=1768842010]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, 11.4)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="." unique_id=1307901605]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, -11.4)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="." unique_id=1915369556]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, 22.8)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="." unique_id=529236342]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, -22.8)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="." unique_id=273622049]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, -57.100002)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="." unique_id=314075339]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, -45.700005)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="." unique_id=876939312]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, -68.5)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="." unique_id=942554456]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, -34.300003)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D11" type="MeshInstance3D" parent="." unique_id=605735233]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, -79.9)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D12" type="MeshInstance3D" parent="." unique_id=1853589838]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, 114.700005)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D13" type="MeshInstance3D" parent="." unique_id=841928128]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, 126.100006)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D14" type="MeshInstance3D" parent="." unique_id=1244499027]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, 103.3)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D15" type="MeshInstance3D" parent="." unique_id=1850522853]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, 137.5)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D16" type="MeshInstance3D" parent="." unique_id=2035342043]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, 91.90001)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D17" type="MeshInstance3D" parent="." unique_id=1293927550]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, 57.600002)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D18" type="MeshInstance3D" parent="." unique_id=460939683]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, 69)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D19" type="MeshInstance3D" parent="." unique_id=929690133]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, 46.200005)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D20" type="MeshInstance3D" parent="." unique_id=1633833551]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, 80.4)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D21" type="MeshInstance3D" parent="." unique_id=1554934903]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, 34.800003)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D22" type="MeshInstance3D" parent="." unique_id=1014124446]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, -229.5)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D23" type="MeshInstance3D" parent="." unique_id=21891088]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, -218.1)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D24" type="MeshInstance3D" parent="." unique_id=429033363]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, -240.9)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D25" type="MeshInstance3D" parent="." unique_id=766700417]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, -206.7)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D26" type="MeshInstance3D" parent="." unique_id=1173891887]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, -252.3)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D27" type="MeshInstance3D" parent="." unique_id=354359867]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, -286.6)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D28" type="MeshInstance3D" parent="." unique_id=1598069623]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, -275.2)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D29" type="MeshInstance3D" parent="." unique_id=41889709]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, -298)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D30" type="MeshInstance3D" parent="." unique_id=1455365747]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, -263.8)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D31" type="MeshInstance3D" parent="." unique_id=352572888]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, -309.4)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D32" type="MeshInstance3D" parent="." unique_id=28713122]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, -114.799995)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D33" type="MeshInstance3D" parent="." unique_id=508110675]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, -103.399994)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D34" type="MeshInstance3D" parent="." unique_id=903105085]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, -126.2)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D35" type="MeshInstance3D" parent="." unique_id=83809023]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, -92)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D36" type="MeshInstance3D" parent="." unique_id=1679870493]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, -137.59999)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D37" type="MeshInstance3D" parent="." unique_id=2085419088]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, -171.9)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D38" type="MeshInstance3D" parent="." unique_id=648712436]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, -160.5)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D39" type="MeshInstance3D" parent="." unique_id=1646900369]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, -183.29999)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D40" type="MeshInstance3D" parent="." unique_id=992147356]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, -149.1)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")
+
+[node name="MeshInstance3D41" type="MeshInstance3D" parent="." unique_id=594146763]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002, -194.7)
+mesh = SubResource("PlaneMesh_ch3vt")
+surface_material_override/0 = SubResource("StandardMaterial3D_splux")

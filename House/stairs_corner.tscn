@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://dyll5ih5ooc3b"]
+
+[ext_resource type="ArrayMesh" uid="uid://bt882aenmemec" path="res://Assets/Objects/OBJ format/stairsCorner.obj" id="1_8ncv4"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_8ncv4"]
+points = PackedVector3Array(-0.79399747, -0.5189393, -0.42664298, -2.8228145, 0.62380946, 0.5083332, -2.8228145, 0.62380946, -0.52880955, 0.5756999, -0.52853763, 0.5083332, 0.5756999, -0.52853763, -0.52880955, -2.1890218, 0.1051478, 0.5083332, -0.79399747, -0.5189393, 0.40616664, -3.0534487, 0.56611145, -0.52880955, 0.54930276, -0.615, 0.48476177, -2.1890218, 0.1051478, -0.52880955, -3.0534487, 0.56611145, 0.5083332, 0.5306839, -0.6085979, -0.5, 0.63308775, -0.58611155, -0.52880955, -3.0190837, 0.611993, 0.4986652, 0.63308775, -0.58611155, 0.5083332, -2.3041584, 0.1628458, -0.52880955, -2.3041584, 0.1628458, 0.5083332)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_q43wn"]
+size = Vector3(2.3120117, 0.99072266, 2.777832)
+
+[node name="StairsCorner" type="StaticBody3D" unique_id=67323016]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=937861345]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+mesh = ExtResource("1_8ncv4")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=1613754496]
+transform = Transform3D(1, 0, 0, 0, 2.2, 0, 0, 0, 2.3755906, -0.6000001, 1.1931623, 1.2)
+shape = SubResource("ConvexPolygonShape3D_8ncv4")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="." unique_id=1223432909]
+transform = Transform3D(-4.3711392e-08, -1.4575012e-15, 2.3755908, -0.0034557506, 2.1999872, -3.5884584e-10, -0.999994, -0.0076026767, -1.0383974e-07, -4.6000004, 2.6450481, 0.9799502)
+shape = SubResource("ConvexPolygonShape3D_8ncv4")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=510938596]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.6190476, 2.0633926, 1.3991699)
+shape = SubResource("BoxShape3D_q43wn")

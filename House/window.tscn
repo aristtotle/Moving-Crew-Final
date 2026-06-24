@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bs21yvm28f3nb"]
+
+[ext_resource type="ArrayMesh" uid="uid://bfg14p4kh28hg" path="res://Assets/Objects/OBJ format/wallWindow.obj" id="1_3rwhk"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_ru7a3"]
+points = PackedVector3Array(-1, 0, -4.865229e-06, -1, 0, 0.04999614, -1, 1.2894058, -4.865229e-06, -0.7370791, 0.34295794, -0.01955, 0, 0, -4.865229e-06, 0, 0, 0.04999614, -0.7370791, 0.34295794, 0.06954999, -1, 1.2894058, 0.04999614, 0, 1.2894058, -4.865229e-06, -0.7370791, 1.1065032, -0.01955, -0.2630188, 0.34295794, -0.01955, 0, 1.2894058, 0.04999614, -0.2630188, 0.34295794, 0.06954999, -0.7370791, 1.1065032, 0.06954999, -0.2630188, 1.1065032, -0.01955, -0.2630188, 1.1065032, 0.06954999)
+
+[node name="Window" type="StaticBody3D" unique_id=814586873]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1284382301]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+mesh = ExtResource("1_3rwhk")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1369969048]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_ru7a3")

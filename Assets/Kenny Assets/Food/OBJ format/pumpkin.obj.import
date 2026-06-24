@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bt3kp0d1eiduw"
+path="res://.godot/imported/pumpkin.obj-42fa7dc71939a25377700cd62d59fa03.mesh"
+
+[deps]
+
+files=["res://.godot/imported/pumpkin.obj-42fa7dc71939a25377700cd62d59fa03.mesh"]
+
+source_file="res://Assets/Kenny Assets/Food/OBJ format/pumpkin.obj"
+dest_files=["res://.godot/imported/pumpkin.obj-42fa7dc71939a25377700cd62d59fa03.mesh", "res://.godot/imported/pumpkin.obj-42fa7dc71939a25377700cd62d59fa03.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

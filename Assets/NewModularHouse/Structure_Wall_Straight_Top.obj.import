@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cqwnb1fgk7w80"
+path="res://.godot/imported/Structure_Wall_Straight_Top.obj-5b7f80ba9da2d4451608d5f048f7804a.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Structure_Wall_Straight_Top.obj-5b7f80ba9da2d4451608d5f048f7804a.mesh"]
+
+source_file="res://Assets/NewModularHouse/Structure_Wall_Straight_Top.obj"
+dest_files=["res://.godot/imported/Structure_Wall_Straight_Top.obj-5b7f80ba9da2d4451608d5f048f7804a.mesh", "res://.godot/imported/Structure_Wall_Straight_Top.obj-5b7f80ba9da2d4451608d5f048f7804a.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

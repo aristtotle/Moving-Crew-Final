@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://dohafcyhf8cc"]
+
+[ext_resource type="Script" uid="uid://d06h7cwmxcbm5" path="res://Scripts/Objects/plant.gd" id="1_dc3fm"]
+[ext_resource type="ArrayMesh" uid="uid://djpqoc4hkg2gm" path="res://Assets/Objects/OBJ format/pottedPlant.obj" id="1_r5cgt"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_7erdq"]
+points = PackedVector3Array(0.013365708, -0.005125463, -0.08435852, 0.0029949173, 0.5241294, 0.12325239, -0.0073758736, 0.5241294, 0.12325239, 0.0029949173, 0.5241294, -0.12589046, 0.10680952, 0.6591905, 0.00902127, -0.111190476, 0.6591905, -0.0013190359, -0.017746665, -0.005125463, 0.08169606, 0.07565447, -0.005125463, 0.050577596, -0.080035426, 0.05717042, -0.053215668, 0.0860466, 0.24405804, -0.06360475, -0.090427555, 0.24405804, 0.06094229, -0.069664635, -0.005125463, 0.050577596, 0.0860466, 0.24405804, 0.06094229, 0.07565447, 0.026022494, -0.053215668, 0.10680952, 0.6487211, -0.0116837295, -0.090427555, 0.24405804, -0.053215668, 0.013365708, 0.05717042, 0.09210953, -0.017746665, -0.005125463, -0.08435852, -0.0073758736, 0.49298143, -0.12589046, -0.111190476, 0.6591905, 0.00902127, 0.013365708, 0.49298143, -0.12589046, 0.013365708, 0.49298143, 0.12325239, -0.111190476, 0.6487211, -0.0116837295, -0.069664635, -0.005125463, -0.053215668, -0.080035426, 0.026022494, 0.050577596, 0.10680952, 0.59682953, -0.0013190359, -0.0073758736, 0.036426812, 0.09210953, 0.07565447, 0.23365372, 0.07133137, 0.06528368, -0.005125463, -0.053215668, -0.069664635, 0.24405804, -0.07396944, -0.017746665, 0.23365372, -0.1051123, -0.0073758736, 0.48264214, 0.12325239)
+
+[sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_kju48"]
+properties/0/path = NodePath(".:angular_velocity")
+properties/0/spawn = true
+properties/0/replication_mode = 1
+properties/1/path = NodePath(".:linear_velocity")
+properties/1/spawn = true
+properties/1/replication_mode = 1
+properties/2/path = NodePath(".:position")
+properties/2/spawn = true
+properties/2/replication_mode = 1
+properties/3/path = NodePath(".:rotation")
+properties/3/spawn = true
+properties/3/replication_mode = 1
+
+[node name="Plant" type="RigidBody3D" unique_id=1006428428]
+script = ExtResource("1_dc3fm")
+durability = 0.6
+damage_scale = 8.0
+heavy_damage_multiplier = 1.0
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1828291580]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+mesh = ExtResource("1_r5cgt")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=638492838]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_7erdq")
+
+[node name="AnchorL" type="Marker3D" parent="." unique_id=1005014094 groups=["grab_anchor"]]
+
+[node name="AnchorR" type="Marker3D" parent="." unique_id=596816880 groups=["grab_anchor"]]
+
+[node name="MultiplayerSynchronizer" type="MultiplayerSynchronizer" parent="." unique_id=78355601]
+replication_config = SubResource("SceneReplicationConfig_kju48")

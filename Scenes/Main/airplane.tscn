@@ -1,0 +1,153 @@
+[gd_scene format=3 uid="uid://ble4vt75ysfl"]
+
+[ext_resource type="Script" uid="uid://bahtu2qgnf4ak" path="res://Scripts/Main/level_manager.gd" id="1_l6s21"]
+[ext_resource type="Script" uid="uid://bb2gg8q2re4iu" path="res://Multiplayer/player_spawn.gd" id="2_tv8d5"]
+[ext_resource type="PackedScene" uid="uid://dj5ksi3haj11" path="res://Scenes/Player/player.tscn" id="3_vsd0g"]
+[ext_resource type="Script" uid="uid://bsixptwdm6e6y" path="res://Scripts/Main/wind_manager.gd" id="4_307ud"]
+[ext_resource type="PackedScene" uid="uid://l0dni2fj2ayi" path="res://Scenes/Main/truck.tscn" id="4_tv8d5"]
+[ext_resource type="Script" uid="uid://bukpcdikqn1of" path="res://Scripts/Main/wind_safe_zone.gd" id="5_el23o"]
+[ext_resource type="Script" uid="uid://c6roxmm7vsa4s" path="res://Scripts/Main/drop_zone.gd" id="8_lqly3"]
+[ext_resource type="Script" uid="uid://crdlmjadllulp" path="res://Scripts/Main/KillZone.gd" id="9_b8hx2"]
+[ext_resource type="PackedScene" uid="uid://fyqyubltb5hu" path="res://Scenes/Main/plane.tscn" id="10_ih2bn"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_307ud"]
+ground_bottom_color = Color(0.49265522, 0.56352395, 0.72637415, 1)
+
+[sub_resource type="Sky" id="Sky_m2m5c"]
+sky_material = SubResource("ProceduralSkyMaterial_307ud")
+
+[sub_resource type="Environment" id="Environment_el23o"]
+background_mode = 2
+sky = SubResource("Sky_m2m5c")
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_lqly3"]
+radius = 3.6000001
+height = 83.84556
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ic7tv"]
+size = Vector3(10.594663, 8.3675785, 20.6)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ih2bn"]
+size = Vector3(1419.6, 32, 1579.4)
+
+[node name="Airplane" type="Node3D" unique_id=1992063514]
+
+[node name="LevelManager" type="Node" parent="." unique_id=797698106]
+script = ExtResource("1_l6s21")
+level_name = "Airplane"
+
+[node name="MultiplayerSpawner" type="MultiplayerSpawner" parent="." unique_id=3917971]
+_spawnable_scenes = PackedStringArray("uid://dj5ksi3haj11")
+spawn_path = NodePath("..")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1633817102]
+environment = SubResource("Environment_el23o")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1377956204]
+transform = Transform3D(-0.7071067, -0.6123726, 0.35355338, 2.7805946e-08, 0.49999994, 0.86602545, -0.7071068, 0.61237246, -0.35355327, -60.984535, 17.882032, -0.7009392)
+light_energy = 1.2
+shadow_enabled = true
+
+[node name="ObjectSpawnPoints" type="Node" parent="." unique_id=1702822763]
+
+[node name="Marker3D" type="Marker3D" parent="ObjectSpawnPoints" unique_id=801288976]
+transform = Transform3D(0.8660254, 0, -0.5, 0, 1, 0, 0.5, 0, 0.8660254, -48.980335, -6.9934998, -58.846954)
+
+[node name="Marker3D2" type="Marker3D" parent="ObjectSpawnPoints" unique_id=1380826910]
+transform = Transform3D(0.8660254, 0, -0.5, 0, 1, 0, 0.5, 0, 0.8660254, -48.980335, -6.9934998, -61.146957)
+
+[node name="Marker3D3" type="Marker3D" parent="ObjectSpawnPoints" unique_id=781186770]
+transform = Transform3D(0.8660254, 0, -0.5, 0, 1, 0, 0.5, 0, 0.8660254, -47.380337, -6.9934998, -58.44696)
+
+[node name="Marker3D4" type="Marker3D" parent="ObjectSpawnPoints" unique_id=1177095478]
+transform = Transform3D(0.8660254, 0, 0.5, 0, 1, 0, -0.5, 0, 0.8660254, -47.78034, -6.9934998, -56.94696)
+
+[node name="Marker3D5" type="Marker3D" parent="ObjectSpawnPoints" unique_id=2095919710]
+transform = Transform3D(0.8660254, 0, -0.5, 0, 1, 0, 0.5, 0, 0.8660254, -50.180332, -6.9934998, -57.246964)
+
+[node name="Marker3D6" type="Marker3D" parent="ObjectSpawnPoints" unique_id=945689689]
+transform = Transform3D(0.8660254, 0, 0.5, 0, 1, 0, -0.5, 0, 0.8660254, -47.180332, -6.9934998, -60.246964)
+
+[node name="Marker3D7" type="Marker3D" parent="ObjectSpawnPoints" unique_id=374909488]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -52.78033, -6.9934998, -58.846954)
+
+[node name="Marker3D8" type="Marker3D" parent="ObjectSpawnPoints" unique_id=797886424]
+transform = Transform3D(0.8660254, 0, -0.5, 0, 1, 0, 0.5, 0, 0.8660254, -50.78033, -6.9934998, -60.646957)
+
+[node name="Marker3D9" type="Marker3D" parent="ObjectSpawnPoints" unique_id=872001495]
+transform = Transform3D(0.8660254, 0, 0.5, 0, 1, 0, -0.5, 0, 0.8660254, -52.580334, -6.9934998, -62.046967)
+
+[node name="PlayerSpawn" type="Node" parent="." unique_id=119897819 node_paths=PackedStringArray("spawn_points")]
+script = ExtResource("2_tv8d5")
+player_scene = ExtResource("3_vsd0g")
+spawn_points = [NodePath("SpawnPoint1"), NodePath("SpawnPoint2")]
+
+[node name="SpawnPoint2" type="Marker3D" parent="PlayerSpawn" unique_id=1746532567]
+transform = Transform3D(-0.06580367, 0, -0.9978326, 0, 1, 0, 0.9978326, 0, -0.06580367, -28.728374, -6.385728, -56.611916)
+
+[node name="SpawnPoint1" type="Marker3D" parent="PlayerSpawn" unique_id=1393417168]
+transform = Transform3D(-0.1946967, 0, 0.9808635, 0, 1, 0, -0.9808635, 0, -0.1946967, -30.076206, -6.4621778, -62.29986)
+
+[node name="WindManager" type="Node" parent="." unique_id=1307813226]
+script = ExtResource("4_307ud")
+min_time_between_gusts = 12.0
+max_time_between_gusts = 25.0
+min_gust_duration = 8.0
+max_gust_duration = 15.0
+constant_object_push_strength = 6.0
+gust_player_push_strength = 1.9
+gust_object_push_strength = 13.0
+
+[node name="SpawnedObjects" type="Node3D" parent="." unique_id=358599482]
+
+[node name="Plane2" type="StaticBody3D" parent="." unique_id=1454373723]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -35.600002, -8.200001, 118.8)
+
+[node name="WindSafeZone" type="Area3D" parent="Plane2" unique_id=184310897]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -40.730675)
+script = ExtResource("5_el23o")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Plane2/WindSafeZone" unique_id=1828238663]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 14.230644, 4.7683716e-07, 0)
+shape = SubResource("CapsuleShape3D_lqly3")
+
+[node name="WindSafeZone2" type="Area3D" parent="Plane2" unique_id=266703765]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -120.16386)
+script = ExtResource("5_el23o")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Plane2/WindSafeZone2" unique_id=709342061]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 14.230644, 4.7683716e-07, 1.4217415)
+shape = SubResource("CapsuleShape3D_lqly3")
+
+[node name="Truck" parent="." unique_id=1546329487 instance=ExtResource("4_tv8d5")]
+transform = Transform3D(-0.06491551, 0, 0.9978907, 0, 1, 0, -0.9978907, 0, -0.06491551, -32.997036, -8.252226, -59.025978)
+
+[node name="DropZones" type="Node3D" parent="." unique_id=724564743]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26, 13.7, -397.6)
+
+[node name="OtherBank" type="Area3D" parent="DropZones" unique_id=793174653]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -7.329899, 0, 446.28387)
+script = ExtResource("8_lqly3")
+accepted_types = Array[String](["couch", "coffee_table", "box", "plant"])
+objective_type = Array[String](["couch", "coffee_table", "box", "plant"])
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DropZones/OtherBank" unique_id=1034508638]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.695065, -20.825268, 60.072594)
+shape = SubResource("BoxShape3D_ic7tv")
+
+[node name="KillZone" type="Area3D" parent="." unique_id=1651510363 node_paths=PackedStringArray("respawn_marker")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -242.56705, 68.699005)
+script = ExtResource("9_b8hx2")
+respawn_marker = NodePath("../PlayerSpawn/SpawnPoint1")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="KillZone" unique_id=91612931]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -99.60004, 0, 18.399963)
+shape = SubResource("BoxShape3D_ih2bn")
+
+[node name="Airplane" parent="." unique_id=1957719850 instance=ExtResource("10_ih2bn")]
+transform = Transform3D(-2, 0, 3.019916e-07, 0, 2, 0, -3.019916e-07, 0, -2, -17.585648, -7.5, -59.247437)
+disable_mode = 1
+
+[node name="Airplane2" parent="." unique_id=214682107 instance=ExtResource("10_ih2bn")]
+transform = Transform3D(-2.001, -1.7493296e-07, -3.019916e-07, -1.7493296e-07, 2.001, 0, -3.0214258e-07, -2.6414145e-14, 2, -17.585648, -7.5, 57.697624)
+disable_mode = 1

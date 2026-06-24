@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://lfkyyypei0yp"]
+
+[ext_resource type="PackedScene" uid="uid://cfdj108u8hbts" path="res://Assets/Boats/Speed_Boat.fbx" id="1_h0wk2"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wetmg"]
+albedo_color = Color(0.06469653, 0.06469653, 0.06469653, 1)
+
+[node name="Speed_Boat" unique_id=734929057 instance=ExtResource("1_h0wk2")]
+
+[node name="Speed_Boat" parent="." index="0" unique_id=2026095973]
+surface_material_override/0 = SubResource("StandardMaterial3D_wetmg")

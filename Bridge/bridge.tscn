@@ -1,0 +1,514 @@
+[gd_scene format=3 uid="uid://ch8f0yxixr83f"]
+
+[ext_resource type="PackedScene" uid="uid://bwlrf6ehsxvp7" path="res://Bridge/plank.tscn" id="1_8m3tu"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_8m3tu"]
+size = Vector3(2.46, 0.12, 0.66)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8m3tu"]
+albedo_color = Color(0.3320544, 0.16036913, 2.4065375e-08, 1)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_fnxbh"]
+points = PackedVector3Array(1.2495239, 0.07666667, 0.35333335, -1.2495239, -0.07952382, -0.34952378, -1.2495239, 0.07666667, -0.34952378, 1.2495239, -0.07952382, -0.34952378, -1.2495239, -0.07952382, 0.35333335, -1.2495239, 0.07666667, 0.35333335, 1.2495239, 0.07666667, -0.34952378, 1.2495239, -0.07952382, 0.35333335)
+
+[node name="Bridge" type="Node3D" unique_id=895428252]
+
+[node name="Anchor" type="StaticBody3D" parent="." unique_id=587164608]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Anchor" unique_id=1333508860]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.6)
+mesh = SubResource("BoxMesh_8m3tu")
+surface_material_override/0 = SubResource("StandardMaterial3D_8m3tu")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Anchor" unique_id=290041762]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.6)
+shape = SubResource("ConvexPolygonShape3D_fnxbh")
+
+[node name="Anchor2" type="StaticBody3D" parent="." unique_id=1534813964]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 21)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Anchor2" unique_id=1371700104]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.6)
+mesh = SubResource("BoxMesh_8m3tu")
+surface_material_override/0 = SubResource("StandardMaterial3D_8m3tu")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Anchor2" unique_id=60333014]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.6)
+shape = SubResource("ConvexPolygonShape3D_fnxbh")
+
+[node name="PinJoint3D35" type="PinJoint3D" parent="." unique_id=746377236]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, -0.26453063)
+node_a = NodePath("../Anchor")
+node_b = NodePath("../Plank")
+
+[node name="PinJoint3D74" type="PinJoint3D" parent="." unique_id=357226297]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, -0.26453063)
+node_a = NodePath("../Anchor")
+node_b = NodePath("../Plank")
+
+[node name="PinJoint3D72" type="PinJoint3D" parent="." unique_id=95838531]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 21.23547)
+node_a = NodePath("../Anchor2")
+node_b = NodePath("../Plank36")
+
+[node name="PinJoint3D73" type="PinJoint3D" parent="." unique_id=492404733]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 21.23547)
+node_a = NodePath("../Anchor2")
+node_b = NodePath("../Plank36")
+
+[node name="Plank" parent="." unique_id=1551036647 instance=ExtResource("1_8m3tu")]
+
+[node name="PinJoint3D" type="PinJoint3D" parent="." unique_id=50548060]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 0.3)
+node_a = NodePath("../Plank")
+node_b = NodePath("../Plank2")
+
+[node name="Plank2" parent="." unique_id=1296457851 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.6)
+
+[node name="Plank3" parent="." unique_id=249108034 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.2)
+
+[node name="PinJoint3D2" type="PinJoint3D" parent="." unique_id=654839338]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 0.8817966)
+node_a = NodePath("../Plank2")
+node_b = NodePath("../Plank3")
+
+[node name="Plank4" parent="." unique_id=347637451 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.8000001)
+
+[node name="PinJoint3D3" type="PinJoint3D" parent="." unique_id=48520491]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 1.5000001)
+node_a = NodePath("../Plank3")
+node_b = NodePath("../Plank4")
+
+[node name="Plank5" parent="." unique_id=120106540 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.4)
+
+[node name="Plank6" parent="." unique_id=460490658 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3)
+
+[node name="PinJoint3D4" type="PinJoint3D" parent="." unique_id=809784254]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 2.0817966)
+node_a = NodePath("../Plank4")
+node_b = NodePath("../Plank5")
+
+[node name="PinJoint3D5" type="PinJoint3D" parent="." unique_id=1730227150]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 2.7)
+node_a = NodePath("../Plank5")
+node_b = NodePath("../Plank6")
+
+[node name="PinJoint3D21" type="PinJoint3D" parent="." unique_id=363180827]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 3.3000002)
+node_a = NodePath("../Plank6")
+node_b = NodePath("../Plank7")
+
+[node name="Plank7" parent="." unique_id=784299606 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3.6000001)
+
+[node name="PinJoint3D11" type="PinJoint3D" parent="." unique_id=795523009]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 3.9)
+node_a = NodePath("../Plank7")
+node_b = NodePath("../Plank8")
+
+[node name="Plank8" parent="." unique_id=211322813 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4.2000003)
+
+[node name="Plank9" parent="." unique_id=1911181122 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4.8)
+
+[node name="PinJoint3D12" type="PinJoint3D" parent="." unique_id=2105155568]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 4.4817967)
+node_a = NodePath("../Plank8")
+node_b = NodePath("../Plank9")
+
+[node name="Plank10" parent="." unique_id=717875614 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 5.4)
+
+[node name="PinJoint3D13" type="PinJoint3D" parent="." unique_id=1610364588]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 5.1000004)
+node_a = NodePath("../Plank9")
+node_b = NodePath("../Plank10")
+
+[node name="Plank11" parent="." unique_id=1416589758 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6)
+
+[node name="Plank12" parent="." unique_id=1952086690 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6.6000004)
+
+[node name="PinJoint3D14" type="PinJoint3D" parent="." unique_id=590874351]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 5.681797)
+node_a = NodePath("../Plank10")
+node_b = NodePath("../Plank11")
+
+[node name="PinJoint3D15" type="PinJoint3D" parent="." unique_id=1990993269]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 6.3)
+node_a = NodePath("../Plank11")
+node_b = NodePath("../Plank12")
+
+[node name="PinJoint3D22" type="PinJoint3D" parent="." unique_id=702590299]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 6.9)
+node_a = NodePath("../Plank12")
+node_b = NodePath("../Plank13")
+
+[node name="Plank13" parent="." unique_id=612066441 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 7.2000003)
+
+[node name="PinJoint3D16" type="PinJoint3D" parent="." unique_id=293371821]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 7.5)
+node_a = NodePath("../Plank13")
+node_b = NodePath("../Plank14")
+
+[node name="Plank14" parent="." unique_id=430207925 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 7.8)
+
+[node name="Plank15" parent="." unique_id=2124641210 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 8.400001)
+
+[node name="PinJoint3D17" type="PinJoint3D" parent="." unique_id=462346004]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 8.081797)
+node_a = NodePath("../Plank14")
+node_b = NodePath("../Plank15")
+
+[node name="Plank16" parent="." unique_id=426769925 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 9)
+
+[node name="PinJoint3D18" type="PinJoint3D" parent="." unique_id=581569843]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 8.700001)
+node_a = NodePath("../Plank15")
+node_b = NodePath("../Plank16")
+
+[node name="Plank17" parent="." unique_id=705388693 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 9.6)
+
+[node name="Plank18" parent="." unique_id=819301242 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 10.200001)
+
+[node name="PinJoint3D19" type="PinJoint3D" parent="." unique_id=1786994359]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 9.281797)
+node_a = NodePath("../Plank16")
+node_b = NodePath("../Plank17")
+
+[node name="PinJoint3D20" type="PinJoint3D" parent="." unique_id=1978886064]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 9.900001)
+node_a = NodePath("../Plank17")
+node_b = NodePath("../Plank18")
+
+[node name="PinJoint3D36" type="PinJoint3D" parent="." unique_id=689714012]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 10.500001)
+node_a = NodePath("../Plank18")
+node_b = NodePath("../Plank19")
+
+[node name="PinJoint3D71" type="PinJoint3D" parent="." unique_id=1927766269]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 10.500001)
+node_a = NodePath("../Plank18")
+node_b = NodePath("../Plank19")
+
+[node name="PinJoint3D23" type="PinJoint3D" parent="." unique_id=1237106040]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 3.3000002)
+node_a = NodePath("../Plank6")
+node_b = NodePath("../Plank7")
+
+[node name="PinJoint3D24" type="PinJoint3D" parent="." unique_id=2131055198]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 3.9)
+node_a = NodePath("../Plank7")
+node_b = NodePath("../Plank8")
+
+[node name="PinJoint3D25" type="PinJoint3D" parent="." unique_id=169935839]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 4.4817967)
+node_a = NodePath("../Plank8")
+node_b = NodePath("../Plank9")
+
+[node name="PinJoint3D26" type="PinJoint3D" parent="." unique_id=1957524416]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 5.1000004)
+node_a = NodePath("../Plank9")
+node_b = NodePath("../Plank10")
+
+[node name="PinJoint3D27" type="PinJoint3D" parent="." unique_id=1523780958]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 5.681797)
+node_a = NodePath("../Plank10")
+node_b = NodePath("../Plank11")
+
+[node name="PinJoint3D28" type="PinJoint3D" parent="." unique_id=1054597981]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 6.3)
+node_a = NodePath("../Plank11")
+node_b = NodePath("../Plank12")
+
+[node name="PinJoint3D29" type="PinJoint3D" parent="." unique_id=1291509142]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 6.9)
+node_a = NodePath("../Plank12")
+node_b = NodePath("../Plank13")
+
+[node name="PinJoint3D30" type="PinJoint3D" parent="." unique_id=720342099]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 7.5)
+node_a = NodePath("../Plank13")
+node_b = NodePath("../Plank14")
+
+[node name="PinJoint3D31" type="PinJoint3D" parent="." unique_id=916444103]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 8.081797)
+node_a = NodePath("../Plank14")
+node_b = NodePath("../Plank15")
+
+[node name="PinJoint3D32" type="PinJoint3D" parent="." unique_id=1647250954]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 8.700001)
+node_a = NodePath("../Plank15")
+node_b = NodePath("../Plank16")
+
+[node name="PinJoint3D33" type="PinJoint3D" parent="." unique_id=1988298692]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 9.281797)
+node_a = NodePath("../Plank16")
+node_b = NodePath("../Plank17")
+
+[node name="PinJoint3D34" type="PinJoint3D" parent="." unique_id=250312176]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 9.900001)
+node_a = NodePath("../Plank17")
+node_b = NodePath("../Plank18")
+
+[node name="PinJoint3D6" type="PinJoint3D" parent="." unique_id=440147745]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 0.3)
+node_a = NodePath("../Plank")
+node_b = NodePath("../Plank2")
+
+[node name="PinJoint3D7" type="PinJoint3D" parent="." unique_id=154967749]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 0.8817966)
+node_a = NodePath("../Plank2")
+node_b = NodePath("../Plank3")
+
+[node name="PinJoint3D8" type="PinJoint3D" parent="." unique_id=1872556865]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 1.5000001)
+node_a = NodePath("../Plank3")
+node_b = NodePath("../Plank4")
+
+[node name="PinJoint3D9" type="PinJoint3D" parent="." unique_id=1168791438]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 2.0817966)
+node_a = NodePath("../Plank4")
+node_b = NodePath("../Plank5")
+
+[node name="PinJoint3D10" type="PinJoint3D" parent="." unique_id=1136987285]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 2.7)
+node_a = NodePath("../Plank5")
+node_b = NodePath("../Plank6")
+
+[node name="Plank19" parent="." unique_id=1691984911 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 10.8)
+
+[node name="PinJoint3D37" type="PinJoint3D" parent="." unique_id=1966501102]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 11.1)
+node_a = NodePath("../Plank19")
+node_b = NodePath("../Plank20")
+
+[node name="Plank20" parent="." unique_id=1787939159 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 11.4)
+
+[node name="Plank21" parent="." unique_id=453550394 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 12)
+
+[node name="PinJoint3D38" type="PinJoint3D" parent="." unique_id=1496174860]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 11.681797)
+node_a = NodePath("../Plank20")
+node_b = NodePath("../Plank21")
+
+[node name="Plank22" parent="." unique_id=1728623752 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 12.6)
+
+[node name="PinJoint3D39" type="PinJoint3D" parent="." unique_id=1996975252]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 12.3)
+node_a = NodePath("../Plank21")
+node_b = NodePath("../Plank22")
+
+[node name="Plank23" parent="." unique_id=1733508638 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 13.200001)
+
+[node name="Plank24" parent="." unique_id=713815261 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 13.8)
+
+[node name="PinJoint3D40" type="PinJoint3D" parent="." unique_id=297979358]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 12.881797)
+node_a = NodePath("../Plank22")
+node_b = NodePath("../Plank23")
+
+[node name="PinJoint3D41" type="PinJoint3D" parent="." unique_id=504903455]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 13.5)
+node_a = NodePath("../Plank23")
+node_b = NodePath("../Plank24")
+
+[node name="PinJoint3D42" type="PinJoint3D" parent="." unique_id=869616788]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 14.1)
+node_a = NodePath("../Plank24")
+node_b = NodePath("../Plank25")
+
+[node name="Plank25" parent="." unique_id=656301683 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 14.400001)
+
+[node name="PinJoint3D43" type="PinJoint3D" parent="." unique_id=594844508]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 14.700001)
+node_a = NodePath("../Plank25")
+node_b = NodePath("../Plank26")
+
+[node name="Plank26" parent="." unique_id=1391491705 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 15.000001)
+
+[node name="Plank27" parent="." unique_id=1737768024 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 15.6)
+
+[node name="PinJoint3D44" type="PinJoint3D" parent="." unique_id=346337]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 15.281796)
+node_a = NodePath("../Plank26")
+node_b = NodePath("../Plank27")
+
+[node name="Plank28" parent="." unique_id=1650617604 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 16.2)
+
+[node name="PinJoint3D45" type="PinJoint3D" parent="." unique_id=1286096510]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 15.900001)
+node_a = NodePath("../Plank27")
+node_b = NodePath("../Plank28")
+
+[node name="Plank29" parent="." unique_id=1593873223 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 16.8)
+
+[node name="Plank30" parent="." unique_id=201888309 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 17.400002)
+
+[node name="PinJoint3D46" type="PinJoint3D" parent="." unique_id=1690449704]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 16.481796)
+node_a = NodePath("../Plank28")
+node_b = NodePath("../Plank29")
+
+[node name="PinJoint3D47" type="PinJoint3D" parent="." unique_id=45023034]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 17.1)
+node_a = NodePath("../Plank29")
+node_b = NodePath("../Plank30")
+
+[node name="PinJoint3D48" type="PinJoint3D" parent="." unique_id=2036887235]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 17.7)
+node_a = NodePath("../Plank30")
+node_b = NodePath("../Plank31")
+
+[node name="Plank31" parent="." unique_id=810653284 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 18)
+
+[node name="PinJoint3D49" type="PinJoint3D" parent="." unique_id=2049490698]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 18.3)
+node_a = NodePath("../Plank31")
+node_b = NodePath("../Plank32")
+
+[node name="Plank32" parent="." unique_id=785710165 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 18.6)
+
+[node name="Plank33" parent="." unique_id=1544209437 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 19.2)
+
+[node name="PinJoint3D50" type="PinJoint3D" parent="." unique_id=407564705]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 18.881798)
+node_a = NodePath("../Plank32")
+node_b = NodePath("../Plank33")
+
+[node name="Plank34" parent="." unique_id=1492689731 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 19.8)
+
+[node name="PinJoint3D51" type="PinJoint3D" parent="." unique_id=1003908451]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 19.5)
+node_a = NodePath("../Plank33")
+node_b = NodePath("../Plank34")
+
+[node name="Plank35" parent="." unique_id=1675316648 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 20.400002)
+
+[node name="Plank36" parent="." unique_id=1032165550 instance=ExtResource("1_8m3tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 21)
+
+[node name="PinJoint3D52" type="PinJoint3D" parent="." unique_id=860160058]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 20.081799)
+node_a = NodePath("../Plank34")
+node_b = NodePath("../Plank35")
+
+[node name="PinJoint3D53" type="PinJoint3D" parent="." unique_id=63546910]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 20.7)
+node_a = NodePath("../Plank35")
+node_b = NodePath("../Plank36")
+
+[node name="PinJoint3D54" type="PinJoint3D" parent="." unique_id=1694383109]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 11.1)
+node_a = NodePath("../Plank19")
+node_b = NodePath("../Plank20")
+
+[node name="PinJoint3D55" type="PinJoint3D" parent="." unique_id=2067146361]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 11.681797)
+node_a = NodePath("../Plank20")
+node_b = NodePath("../Plank21")
+
+[node name="PinJoint3D56" type="PinJoint3D" parent="." unique_id=1433916802]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 12.3)
+node_a = NodePath("../Plank21")
+node_b = NodePath("../Plank22")
+
+[node name="PinJoint3D57" type="PinJoint3D" parent="." unique_id=1774817086]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 12.881797)
+node_a = NodePath("../Plank22")
+node_b = NodePath("../Plank23")
+
+[node name="PinJoint3D58" type="PinJoint3D" parent="." unique_id=1797365558]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 13.5)
+node_a = NodePath("../Plank23")
+node_b = NodePath("../Plank24")
+
+[node name="PinJoint3D59" type="PinJoint3D" parent="." unique_id=1314134468]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 14.1)
+node_a = NodePath("../Plank24")
+node_b = NodePath("../Plank25")
+
+[node name="PinJoint3D60" type="PinJoint3D" parent="." unique_id=2097583792]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 14.700001)
+node_a = NodePath("../Plank25")
+node_b = NodePath("../Plank26")
+
+[node name="PinJoint3D61" type="PinJoint3D" parent="." unique_id=1098744495]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 15.281796)
+node_a = NodePath("../Plank26")
+node_b = NodePath("../Plank27")
+
+[node name="PinJoint3D62" type="PinJoint3D" parent="." unique_id=1653612561]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 15.900001)
+node_a = NodePath("../Plank27")
+node_b = NodePath("../Plank28")
+
+[node name="PinJoint3D63" type="PinJoint3D" parent="." unique_id=76084849]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 16.481796)
+node_a = NodePath("../Plank28")
+node_b = NodePath("../Plank29")
+
+[node name="PinJoint3D64" type="PinJoint3D" parent="." unique_id=1133738976]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 17.1)
+node_a = NodePath("../Plank29")
+node_b = NodePath("../Plank30")
+
+[node name="PinJoint3D65" type="PinJoint3D" parent="." unique_id=780535665]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 17.7)
+node_a = NodePath("../Plank30")
+node_b = NodePath("../Plank31")
+
+[node name="PinJoint3D66" type="PinJoint3D" parent="." unique_id=33712576]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 18.3)
+node_a = NodePath("../Plank31")
+node_b = NodePath("../Plank32")
+
+[node name="PinJoint3D67" type="PinJoint3D" parent="." unique_id=1710092441]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 18.881798)
+node_a = NodePath("../Plank32")
+node_b = NodePath("../Plank33")
+
+[node name="PinJoint3D68" type="PinJoint3D" parent="." unique_id=874466638]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 19.5)
+node_a = NodePath("../Plank33")
+node_b = NodePath("../Plank34")
+
+[node name="PinJoint3D69" type="PinJoint3D" parent="." unique_id=1905117795]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 20.081799)
+node_a = NodePath("../Plank34")
+node_b = NodePath("../Plank35")
+
+[node name="PinJoint3D70" type="PinJoint3D" parent="." unique_id=164175230]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 20.7)
+node_a = NodePath("../Plank35")
+node_b = NodePath("../Plank36")

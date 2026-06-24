@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bssdylr4kgdd"
+path="res://.godot/imported/cake-birthday.obj-8dcb2c252f3e5b786123fcbb7d29b827.mesh"
+
+[deps]
+
+files=["res://.godot/imported/cake-birthday.obj-8dcb2c252f3e5b786123fcbb7d29b827.mesh"]
+
+source_file="res://Assets/Kenny Assets/Food/OBJ format/cake-birthday.obj"
+dest_files=["res://.godot/imported/cake-birthday.obj-8dcb2c252f3e5b786123fcbb7d29b827.mesh", "res://.godot/imported/cake-birthday.obj-8dcb2c252f3e5b786123fcbb7d29b827.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

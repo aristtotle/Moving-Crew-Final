@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://gqoftchcc77b"
+path="res://.godot/imported/pizza.obj-a5ea84bb5cafc35f6dfd20684f9cc613.mesh"
+
+[deps]
+
+files=["res://.godot/imported/pizza.obj-a5ea84bb5cafc35f6dfd20684f9cc613.mesh"]
+
+source_file="res://Assets/Kenny Assets/Food/OBJ format/pizza.obj"
+dest_files=["res://.godot/imported/pizza.obj-a5ea84bb5cafc35f6dfd20684f9cc613.mesh", "res://.godot/imported/pizza.obj-a5ea84bb5cafc35f6dfd20684f9cc613.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

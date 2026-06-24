@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://ckvotn4l54kh0"
+path="res://.godot/imported/Structure_Roof_Center_Eave.obj-837a0109ccf9de6bd11005ad4b7f3f34.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Structure_Roof_Center_Eave.obj-837a0109ccf9de6bd11005ad4b7f3f34.mesh"]
+
+source_file="res://Assets/NewModularHouse/Structure_Roof_Center_Eave.obj"
+dest_files=["res://.godot/imported/Structure_Roof_Center_Eave.obj-837a0109ccf9de6bd11005ad4b7f3f34.mesh", "res://.godot/imported/Structure_Roof_Center_Eave.obj-837a0109ccf9de6bd11005ad4b7f3f34.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

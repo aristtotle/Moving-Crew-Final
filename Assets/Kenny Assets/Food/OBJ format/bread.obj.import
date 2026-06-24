@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bnm4hvgij36xd"
+path="res://.godot/imported/bread.obj-2e7f1b9dfc0b215d0b8cd6085cba921b.mesh"
+
+[deps]
+
+files=["res://.godot/imported/bread.obj-2e7f1b9dfc0b215d0b8cd6085cba921b.mesh"]
+
+source_file="res://Assets/Kenny Assets/Food/OBJ format/bread.obj"
+dest_files=["res://.godot/imported/bread.obj-2e7f1b9dfc0b215d0b8cd6085cba921b.mesh", "res://.godot/imported/bread.obj-2e7f1b9dfc0b215d0b8cd6085cba921b.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

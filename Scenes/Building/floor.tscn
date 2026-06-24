@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bqmtxaa6k8320"]
+
+[ext_resource type="PackedScene" uid="uid://cxype2pyadtsl" path="res://Assets/Building/GLB format/floor.glb" id="1_l8h1u"]
+
+[node name="Floor" type="Node3D" unique_id=1020715758]
+
+[node name="floor2" parent="." unique_id=1837400257 instance=ExtResource("1_l8h1u")]

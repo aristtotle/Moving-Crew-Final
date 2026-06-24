@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cncs2gbjwr6us"
+path="res://.godot/imported/log_stack.obj-ad09962499447471cea58755bec3c78c.mesh"
+
+[deps]
+
+files=["res://.godot/imported/log_stack.obj-ad09962499447471cea58755bec3c78c.mesh"]
+
+source_file="res://Assets/Kenny Assets/Nature/OBJ format/log_stack.obj"
+dest_files=["res://.godot/imported/log_stack.obj-ad09962499447471cea58755bec3c78c.mesh", "res://.godot/imported/log_stack.obj-ad09962499447471cea58755bec3c78c.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

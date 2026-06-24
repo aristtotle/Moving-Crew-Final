@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://ce4rr3qtwvl0o"
+path="res://.godot/imported/tree_detailed_dark.obj-7504498eaa7ccfc3a9074ad0003a0414.mesh"
+
+[deps]
+
+files=["res://.godot/imported/tree_detailed_dark.obj-7504498eaa7ccfc3a9074ad0003a0414.mesh"]
+
+source_file="res://Assets/Kenny Assets/Nature/OBJ format/tree_detailed_dark.obj"
+dest_files=["res://.godot/imported/tree_detailed_dark.obj-7504498eaa7ccfc3a9074ad0003a0414.mesh", "res://.godot/imported/tree_detailed_dark.obj-7504498eaa7ccfc3a9074ad0003a0414.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

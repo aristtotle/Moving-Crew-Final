@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://b4y2oc3f4v6sk"]
+
+[ext_resource type="ArrayMesh" uid="uid://bbsjx2at4cm6y" path="res://Assets/Objects/OBJ format/stairs.obj" id="1_3lkt7"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_3lkt7"]
+points = PackedVector3Array(-0.033613972, 0, 0.022467075, -1.6349807, 1.3457098, 0.79592854, -1.2877641, 1.1141821, 0.79592854, -1.7786072, 0.029210217, 0.77, -1.8047944, 1.3214216, -5.551115e-17, -1.8183949, 0, 0.022394987, 0.014434576, 0.13028961, 0.79592854, -0.30395317, 0.3908414, -0.014471412, -1.8233999, 1.3350835, 0.78959715, -1.6349807, 1.3457098, -0.014471412, -0.07198346, 0.029085638, 0.77, 0.014434576, 0.13028961, -0.014471412, -0.30395317, 0.3908414, 0.79592854, -1.2877641, 1.1141821, -0.014471412, -0.01490912, 0.091299996, 0.7830904)
+
+[node name="Stairs" type="StaticBody3D" unique_id=1590128061]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=876586348]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+mesh = ExtResource("1_3lkt7")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1546159265]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_3lkt7")

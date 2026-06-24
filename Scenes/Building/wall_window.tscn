@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://cjoxnrqk8oxxa"]
+
+[ext_resource type="PackedScene" uid="uid://cmrm8hiyoutra" path="res://Assets/Building/GLB format/wall-window-wide-square.glb" id="1_k5ap8"]
+
+[node name="WallWindow" type="Node3D" unique_id=780734722]
+
+[node name="wall-window-wide-square2" parent="." unique_id=1009482089 instance=ExtResource("1_k5ap8")]

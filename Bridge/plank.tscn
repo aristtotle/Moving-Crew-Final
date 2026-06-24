@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://bwlrf6ehsxvp7"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_y34fd"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_al700"]
+size = Vector3(1.965, 0.05, 0.455)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_y34fd"]
+albedo_color = Color(0.53391373, 0.27370796, 2.1885775e-07, 1)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_h5w3o"]
+points = PackedVector3Array(0.9980952, 0.052967034, 0.25595236, -0.9980952, -0.040586084, -0.24309525, -0.9980952, 0.052967034, -0.24309525, 0.9980952, -0.040586084, -0.24309525, -0.9980952, -0.040586084, 0.25595236, -0.9980952, 0.052967034, 0.25595236, 0.9980952, 0.052967034, -0.24309525, 0.9980952, -0.040586084, 0.25595236)
+
+[node name="Plank" type="RigidBody3D" unique_id=1551036647]
+mass = 2.0
+physics_material_override = SubResource("PhysicsMaterial_y34fd")
+linear_damp = 1.5
+angular_damp = 2.0
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1162972599]
+mesh = SubResource("BoxMesh_al700")
+surface_material_override/0 = SubResource("StandardMaterial3D_y34fd")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=362012240]
+shape = SubResource("ConvexPolygonShape3D_h5w3o")

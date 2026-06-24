@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bpewh3apojky5"
+path="res://.godot/imported/cup-tea.obj-6e1325001b5ce3a3458c196481a1a51b.mesh"
+
+[deps]
+
+files=["res://.godot/imported/cup-tea.obj-6e1325001b5ce3a3458c196481a1a51b.mesh"]
+
+source_file="res://Assets/Kenny Assets/Food/OBJ format/cup-tea.obj"
+dest_files=["res://.godot/imported/cup-tea.obj-6e1325001b5ce3a3458c196481a1a51b.mesh", "res://.godot/imported/cup-tea.obj-6e1325001b5ce3a3458c196481a1a51b.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

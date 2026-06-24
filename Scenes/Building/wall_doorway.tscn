@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://b1l7e63pkygtx"]
+
+[ext_resource type="PackedScene" uid="uid://sokewhubbe5w" path="res://Assets/Building/GLB format/wall-doorway-square.glb" id="1_x8h06"]
+
+[node name="Doorway" type="Node3D" unique_id=785124187]
+
+[node name="wall-doorway-square2" parent="." unique_id=1048156819 instance=ExtResource("1_x8h06")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.3128811, 0, 0, 0.07063216)

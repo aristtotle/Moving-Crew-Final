@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dqsq7b1bn321k"
+path="res://.godot/imported/stairs-wide-wood-handrail.obj-9c04d2057a41b0b20bce271e6ce5e209.mesh"
+
+[deps]
+
+files=["res://.godot/imported/stairs-wide-wood-handrail.obj-9c04d2057a41b0b20bce271e6ce5e209.mesh"]
+
+source_file="res://Assets/Kenny Assets/Fantasy House/OBJ format/stairs-wide-wood-handrail.obj"
+dest_files=["res://.godot/imported/stairs-wide-wood-handrail.obj-9c04d2057a41b0b20bce271e6ce5e209.mesh", "res://.godot/imported/stairs-wide-wood-handrail.obj-9c04d2057a41b0b20bce271e6ce5e209.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

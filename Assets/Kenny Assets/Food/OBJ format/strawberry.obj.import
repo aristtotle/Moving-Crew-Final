@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bg7hrgm3aii0i"
+path="res://.godot/imported/strawberry.obj-06c039deb3f7a3fb165636aa210a63e6.mesh"
+
+[deps]
+
+files=["res://.godot/imported/strawberry.obj-06c039deb3f7a3fb165636aa210a63e6.mesh"]
+
+source_file="res://Assets/Kenny Assets/Food/OBJ format/strawberry.obj"
+dest_files=["res://.godot/imported/strawberry.obj-06c039deb3f7a3fb165636aa210a63e6.mesh", "res://.godot/imported/strawberry.obj-06c039deb3f7a3fb165636aa210a63e6.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

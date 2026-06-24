@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cp8dvjhnywmvx"]
+
+[ext_resource type="ArrayMesh" uid="uid://ev6fmlw0gy5s" path="res://Assets/Objects/OBJ format/wallCorner.obj" id="1_0vlxm"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_l7033"]
+points = PackedVector3Array(-0.4579129, -0.010105848, 0.07168697, -0.49884138, 1.2997341, 0.562877, -0.5602341, 1.2997341, 0.562877, -0.49884138, -0.010105848, 0.562877, -0.5602341, 1.2997341, 0.07168697, -0.5602341, -0.010105848, 0.07168697, -0.4579129, 1.2997341, 0.07168697, -0.5602341, -0.010105848, 0.562877, -0.4579129, -0.010105848, 0.092123166, -0.4579129, 1.2997341, 0.092123166)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_qha8o"]
+points = PackedVector3Array(-0.003031651, 1.2622775, 0.049999997, -0.5397659, -0.010105848, 0.051170632, -0.51848567, 0.040341154, 0.06848563, 0.012768835, -0.010105848, -0.010234119, -0.478265, 1.2997341, -0.010234119, -0.51848567, 1.2492871, 0.06848563, -0.478265, -0.010105848, -0.010234119, -0.003031651, 0.027350815, 0.049999997, 0.012768835, 1.2997341, -0.010234119, -0.43737254, 1.2997341, 0.07163888, -0.43737254, -0.010105848, 0.07163888, -0.5397659, 1.2997341, 0.051170632)
+
+[node name="WallCorner" type="StaticBody3D" unique_id=2133345894]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1090680328]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+mesh = ExtResource("1_0vlxm")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=527100883]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_l7033")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=460954936]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_qha8o")

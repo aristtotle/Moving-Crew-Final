@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://der0kf42xldnw"
+path="res://.godot/imported/roof-gable-end.obj-2c68c2acd522d2a666e92677a8ec0339.mesh"
+
+[deps]
+
+files=["res://.godot/imported/roof-gable-end.obj-2c68c2acd522d2a666e92677a8ec0339.mesh"]
+
+source_file="res://Assets/Kenny Assets/Fantasy House/OBJ format/roof-gable-end.obj"
+dest_files=["res://.godot/imported/roof-gable-end.obj-2c68c2acd522d2a666e92677a8ec0339.mesh", "res://.godot/imported/roof-gable-end.obj-2c68c2acd522d2a666e92677a8ec0339.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

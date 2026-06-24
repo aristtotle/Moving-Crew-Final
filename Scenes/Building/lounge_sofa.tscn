@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://c6f6swix1xqyv"]
+
+[ext_resource type="PackedScene" uid="uid://b56ym3h2p0csv" path="res://Assets/Objects/GLTF format/loungeSofa.glb" id="1_mwhrj"]
+
+[node name="loungeSofa" unique_id=1523044688 instance=ExtResource("1_mwhrj")]

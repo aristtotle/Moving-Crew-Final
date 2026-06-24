@@ -1,0 +1,154 @@
+[gd_scene format=3 uid="uid://hbycb4p2sg8s"]
+
+[ext_resource type="Script" uid="uid://bvebkwbjf54ft" path="res://Multiplayer/title_screen.gd" id="1_6idjh"]
+[ext_resource type="Texture2D" uid="uid://p08a4q4rvuue" path="res://Assets/UI/8873e8ab-821d-4275-81af-c2f1a22783d2.sketchpad.png" id="2_fc71n"]
+[ext_resource type="FontFile" uid="uid://crdrp6c2dxfta" path="res://Assets/Fonts/VollkornRegular-51aXv.ttf" id="3_56v4r"]
+[ext_resource type="FontFile" uid="uid://cwui23mijt5dm" path="res://Assets/Fonts/Handwritten-q67d.ttf" id="4_jyyn4"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_kmp2t"]
+texture = ExtResource("2_fc71n")
+expand_margin_left = 360.0
+expand_margin_top = 290.0
+expand_margin_right = 590.0
+expand_margin_bottom = 225.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_btpug"]
+
+[node name="TitleScreen" type="Control" unique_id=981425335]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_6idjh")
+
+[node name="Panel" type="Panel" parent="." unique_id=1199877722]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -503.5
+offset_top = 330.0
+offset_right = -66.5
+offset_bottom = 428.0
+grow_horizontal = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_kmp2t")
+
+[node name="Label" type="Label" parent="Panel" unique_id=561788365]
+layout_mode = 0
+offset_left = 70.5
+offset_top = -105.0
+offset_right = 507.5
+offset_bottom = -7.0
+theme_override_colors/font_color = Color(0.14509805, 0.14509805, 0.14509805, 1)
+theme_override_fonts/font = ExtResource("3_56v4r")
+theme_override_font_sizes/font_size = 70
+text = "Moving
+Crew"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HostButton" type="Button" parent="." unique_id=1450839610]
+layout_mode = 0
+offset_left = 857.0
+offset_top = 293.0
+offset_right = 1071.0
+offset_bottom = 380.0
+theme_override_fonts/font = ExtResource("4_jyyn4")
+theme_override_font_sizes/font_size = 78
+theme_override_styles/normal = SubResource("StyleBoxTexture_btpug")
+text = "Start
+"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=700394818]
+visible = false
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -354.0
+offset_top = -14.954224
+offset_right = -186.0
+offset_bottom = 182.95422
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_constants/separation = 13
+
+[node name="JoinCodeField" type="LineEdit" parent="VBoxContainer" unique_id=375620878]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+alignment = 1
+
+[node name="JoinButton" type="Button" parent="VBoxContainer" unique_id=66714882]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Join Game"
+
+[node name="Options" type="Button" parent="VBoxContainer" unique_id=1738675679]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+disabled = true
+text = "Settings"
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="." unique_id=803969086]
+visible = false
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -356.0
+offset_top = -80.0
+offset_right = -184.0
+offset_bottom = -30.0
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="StartButton" type="Button" parent="VBoxContainer3" unique_id=1189331137]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Start Game"
+
+[node name="CodeLabel" type="Label" parent="." unique_id=2078082164]
+layout_mode = 0
+offset_left = 42.0
+offset_top = 12.0
+offset_right = 82.0
+offset_bottom = 35.0
+
+[node name="PlayerList" type="VBoxContainer" parent="." unique_id=1715022653]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 126.0
+offset_top = -138.0
+offset_right = 166.0
+offset_bottom = -98.0
+grow_vertical = 0
+
+[node name="RoomCode" type="Label" parent="." unique_id=834251978]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -129.0
+offset_top = 15.0
+offset_right = -89.0
+offset_bottom = 38.0
+grow_horizontal = 0
+
+[node name="Status" type="Label" parent="." unique_id=1292426257]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -129.0
+offset_top = 15.0
+offset_right = -89.0
+offset_bottom = 38.0
+grow_horizontal = 0

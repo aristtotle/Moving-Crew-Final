@@ -1,0 +1,658 @@
+[gd_scene format=3 uid="uid://b8ebr816dlm4m"]
+
+[ext_resource type="Script" uid="uid://beu7jtyps7rua" path="res://Scripts/Main/root_ui.gd" id="1_6bwle"]
+[ext_resource type="Texture2D" uid="uid://p08a4q4rvuue" path="res://Assets/UI/8873e8ab-821d-4275-81af-c2f1a22783d2.sketchpad.png" id="2_tu2bu"]
+[ext_resource type="FontFile" uid="uid://crdrp6c2dxfta" path="res://Assets/Fonts/VollkornRegular-51aXv.ttf" id="3_eeu8j"]
+[ext_resource type="FontFile" uid="uid://cwui23mijt5dm" path="res://Assets/Fonts/Handwritten-q67d.ttf" id="3_sf5sa"]
+[ext_resource type="Texture2D" uid="uid://b04la17u0pk7n" path="res://Assets/UI/settings_100dp_252525_FILL0_wght400_GRAD0_opsz48.png" id="4_sf5sa"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_jn6o4"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ya5kh"]
+texture = ExtResource("2_tu2bu")
+expand_margin_left = 522.0
+expand_margin_top = 145.0
+expand_margin_right = 610.0
+expand_margin_bottom = 55.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dttag"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_y3ewc"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_n87i8"]
+texture = ExtResource("4_sf5sa")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0wou3"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5oxwj"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_nyh6x"]
+texture = ExtResource("2_tu2bu")
+expand_margin_left = 522.0
+expand_margin_top = 145.0
+expand_margin_right = 610.0
+expand_margin_bottom = 55.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_eeu8j"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_iukqh"]
+texture = ExtResource("2_tu2bu")
+expand_margin_left = 522.0
+expand_margin_top = 145.0
+expand_margin_right = 610.0
+expand_margin_bottom = 55.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_c0cuw"]
+
+[node name="GameUI" type="CanvasLayer" unique_id=1236121825]
+script = ExtResource("1_6bwle")
+
+[node name="RootUI" type="Control" parent="." unique_id=1110188420]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Crosshair" type="TextureRect" parent="RootUI" unique_id=1427221567]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -4.5
+offset_top = -4.5
+offset_right = 4.0
+offset_bottom = 4.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("CanvasTexture_jn6o4")
+
+[node name="HoverInfo" type="Label" parent="RootUI" unique_id=902888362]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = 73.5
+offset_right = 20.0
+offset_bottom = 96.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_eeu8j")
+
+[node name="CompletionPopup" type="CenterContainer" parent="RootUI" unique_id=721600884]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = 37.0
+offset_right = 20.0
+offset_bottom = 77.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="RootUI/CompletionPopup" unique_id=2007018922]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_eeu8j")
+
+[node name="NextJobPanel" type="Panel" parent="RootUI" unique_id=1298664335]
+visible = false
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -161.0
+offset_top = 25.0
+offset_right = -27.0
+offset_bottom = 165.0
+grow_horizontal = 0
+
+[node name="NextJobHeader" type="Label" parent="RootUI/NextJobPanel" unique_id=263554143]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_top = 8.0
+offset_right = 20.0
+offset_bottom = 48.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("3_eeu8j")
+
+[node name="NextJobLabel" type="Label" parent="RootUI/NextJobPanel" unique_id=1232181486]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = -40.0
+offset_right = 20.0
+offset_bottom = -17.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("3_sf5sa")
+theme_override_font_sizes/font_size = 19
+
+[node name="Clipboard" type="Panel" parent="RootUI" unique_id=1242281533]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -210.75
+offset_top = -216.625
+offset_right = 210.75
+offset_bottom = 316.625
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxTexture_ya5kh")
+
+[node name="Label" type="Label" parent="RootUI/Clipboard" unique_id=1993004739]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_top = 18.0
+offset_right = 20.0
+offset_bottom = 41.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.14406255, 0.14406255, 0.14406255, 1)
+theme_override_fonts/font = ExtResource("3_eeu8j")
+theme_override_font_sizes/font_size = 32
+text = "Clipboard"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootUI/Clipboard" unique_id=540224399]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="ObjectiveCondition" type="VBoxContainer" parent="RootUI/Clipboard/HBoxContainer" unique_id=679078074]
+layout_mode = 2
+
+[node name="ObjectivesList" type="VBoxContainer" parent="RootUI/Clipboard/HBoxContainer" unique_id=1257477430]
+layout_mode = 2
+alignment = 1
+
+[node name="NumberDelivered" type="VBoxContainer" parent="RootUI/Clipboard/HBoxContainer" unique_id=461787809]
+layout_mode = 2
+alignment = 1
+
+[node name="ObjectiveDestination" type="VBoxContainer" parent="RootUI/Clipboard/HBoxContainer" unique_id=721877235]
+layout_mode = 2
+alignment = 2
+
+[node name="ObjectivesRows" type="VBoxContainer" parent="RootUI/Clipboard" unique_id=505222449]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="QuitButton" type="Button" parent="RootUI/Clipboard" unique_id=7008237]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 9.0
+offset_top = -67.0
+offset_right = 95.0
+offset_bottom = -31.0
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.14509805, 0.14509805, 0.14509805, 1)
+theme_override_fonts/font = ExtResource("3_eeu8j")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxTexture_dttag")
+text = "Quit Job"
+
+[node name="TimerLabel" type="Label" parent="RootUI/Clipboard" unique_id=934782538]
+layout_mode = 0
+offset_left = 338.5
+offset_top = 17.25
+offset_right = 378.5
+offset_bottom = 40.25
+theme_override_colors/font_color = Color(0.14509805, 0.14509805, 0.14509805, 1)
+theme_override_fonts/font = ExtResource("3_eeu8j")
+
+[node name="XOut" type="Button" parent="RootUI/Clipboard" unique_id=186609077]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 11.0
+offset_right = 36.0
+offset_bottom = 42.0
+theme_override_colors/font_color = Color(0.14509805, 0.14509805, 0.14509805, 1)
+theme_override_fonts/font = ExtResource("3_eeu8j")
+theme_override_styles/normal = SubResource("StyleBoxTexture_y3ewc")
+text = " X "
+
+[node name="SettingsButton" type="Button" parent="RootUI/Clipboard" unique_id=319721388]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -37.0
+offset_top = -62.625
+offset_right = -11.0
+offset_bottom = -36.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_styles/normal = SubResource("StyleBoxTexture_n87i8")
+
+[node name="HoverPanel" type="Panel" parent="RootUI" unique_id=565052093]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HoverLabel" type="Label" parent="RootUI/HoverPanel" unique_id=1940487187]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_sf5sa")
+theme_override_font_sizes/font_size = 19
+
+[node name="QuitPanel" type="Panel" parent="RootUI" unique_id=98191135]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -136.0
+offset_top = -72.5
+offset_right = 136.0
+offset_bottom = 72.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="RootUI/QuitPanel" unique_id=166145622]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -52.5
+offset_top = 19.0
+offset_right = 52.5
+offset_bottom = 42.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("3_eeu8j")
+theme_override_font_sizes/font_size = 22
+text = "Are you sure?"
+
+[node name="Yes" type="Button" parent="RootUI/QuitPanel" unique_id=532485067]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -86.0
+offset_top = -57.0
+offset_right = -39.0
+offset_bottom = -26.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("3_sf5sa")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxTexture_0wou3")
+text = "Yeah"
+
+[node name="No" type="Button" parent="RootUI/QuitPanel" unique_id=215024947]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = -57.0
+offset_right = 84.0
+offset_bottom = -26.0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("3_sf5sa")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxTexture_5oxwj")
+text = "Nah"
+
+[node name="InteractLabel" type="Label" parent="RootUI" unique_id=1589170602]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = 73.5
+offset_right = 20.0
+offset_bottom = 96.5
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LevelSelect" type="Panel" parent="RootUI" unique_id=948741578]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -211.0
+offset_top = -217.0
+offset_right = 211.0
+offset_bottom = 317.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxTexture_nyh6x")
+
+[node name="Label" type="Label" parent="RootUI/LevelSelect" unique_id=667985633]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -74.5
+offset_top = 18.0
+offset_right = 74.5
+offset_bottom = 63.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.14509805, 0.14509805, 0.14509805, 1)
+theme_override_fonts/font = ExtResource("3_eeu8j")
+theme_override_font_sizes/font_size = 32
+text = "Select Job"
+
+[node name="LevelList" type="GridContainer" parent="RootUI/LevelSelect" unique_id=568579678]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -111.5
+offset_top = -40.625
+offset_right = 111.5
+offset_bottom = 40.625
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/h_separation = 49
+theme_override_constants/v_separation = 48
+columns = 2
+
+[node name="Level1" type="Button" parent="RootUI/LevelSelect/LevelList" unique_id=211315190]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("3_eeu8j")
+text = "     Level 1     "
+
+[node name="Label" type="Label" parent="RootUI/LevelSelect/LevelList" unique_id=587704379]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.14509805, 0.14509805, 0.14509805, 1)
+theme_override_fonts/font = ExtResource("3_sf5sa")
+theme_override_font_sizes/font_size = 19
+text = "Difficulty: Easy
+Neighborhood
+5 Deliveries
+Time Limit: 15:00"
+
+[node name="Level2" type="Button" parent="RootUI/LevelSelect/LevelList" unique_id=315987292]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_eeu8j")
+disabled = true
+text = "     Level 2     "
+
+[node name="Label2" type="Label" parent="RootUI/LevelSelect/LevelList" unique_id=917577698]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.14509805, 0.14509805, 0.14509805, 1)
+theme_override_fonts/font = ExtResource("3_sf5sa")
+theme_override_font_sizes/font_size = 19
+text = "Difficulty: Medium
+Mountain Village
+10 Deliveries
+Time Limit: 25:00"
+
+[node name="Label2" type="Label" parent="RootUI/LevelSelect" unique_id=233260202]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -83.5
+offset_top = 163.5
+offset_right = 83.5
+offset_bottom = 212.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.14509805, 0.14509805, 0.14509805, 1)
+theme_override_fonts/font = ExtResource("3_sf5sa")
+theme_override_font_sizes/font_size = 25
+text = "DON'T BE LATE
+                       -the Boss"
+horizontal_alignment = 1
+
+[node name="ReturnToLobby" type="Button" parent="RootUI/LevelSelect" unique_id=1231244836]
+layout_mode = 0
+offset_right = 82.0
+offset_bottom = 56.0
+theme_override_colors/font_color = Color(0.14509805, 0.14509805, 0.14509805, 1)
+theme_override_fonts/font = ExtResource("3_eeu8j")
+theme_override_font_sizes/font_size = 19
+theme_override_styles/normal = SubResource("StyleBoxTexture_eeu8j")
+text = "Return To
+Lobby"
+
+[node name="Report" type="Panel" parent="RootUI" unique_id=1637747517]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -211.0
+offset_top = -217.0
+offset_right = 211.0
+offset_bottom = 317.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxTexture_iukqh")
+
+[node name="ReportTitle" type="Label" parent="RootUI/Report" unique_id=978833272]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -52.5
+offset_top = 18.0
+offset_right = 52.5
+offset_bottom = 63.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.14509805, 0.14509805, 0.14509805, 1)
+theme_override_fonts/font = ExtResource("3_eeu8j")
+theme_override_font_sizes/font_size = 28
+text = "Report"
+horizontal_alignment = 1
+
+[node name="ReportRating" type="Label" parent="RootUI/Report" unique_id=185217060]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = -147.0
+offset_right = 20.0
+offset_bottom = -113.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.14509805, 0.14509805, 0.14509805, 1)
+theme_override_fonts/font = ExtResource("3_sf5sa")
+theme_override_font_sizes/font_size = 24
+
+[node name="ReportTime" type="Label" parent="RootUI/Report" unique_id=1123108453]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_top = 99.0
+offset_right = 20.0
+offset_bottom = 122.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.14509805, 0.14509805, 0.14509805, 1)
+theme_override_fonts/font = ExtResource("3_eeu8j")
+theme_override_font_sizes/font_size = 24
+
+[node name="ReportCondition" type="Label" parent="RootUI/Report" unique_id=582151078]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = -195.0
+offset_right = 20.0
+offset_bottom = -153.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("3_eeu8j")
+theme_override_font_sizes/font_size = 30
+
+[node name="ReportRows" type="VBoxContainer" parent="RootUI/Report" unique_id=1183592606]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -43.5
+offset_right = 20.0
+offset_bottom = -20.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ContinueButton" type="Button" parent="RootUI/Report" unique_id=1217847847]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -48.0
+offset_top = -69.0
+offset_right = 48.0
+offset_bottom = -33.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.14509805, 0.14509805, 0.14509805, 1)
+theme_override_fonts/font = ExtResource("3_eeu8j")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxTexture_c0cuw")
+text = "Continue"
+
+[node name="ObjectivesListTopLeft" type="VBoxContainer" parent="RootUI" unique_id=1110953005]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 29.0
+offset_right = 68.0
+offset_bottom = 69.0
+
+[node name="ToolTops" type="VBoxContainer" parent="RootUI" unique_id=460755046]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 21.0
+offset_top = -93.0
+offset_right = 121.0
+offset_bottom = -18.0
+grow_vertical = 0
+
+[node name="Label" type="Label" parent="RootUI/ToolTops" unique_id=393782264]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_sf5sa")
+theme_override_font_sizes/font_size = 19
+text = "Clipboard [X]
+Interact [E]
+Grab [Click]
+Drop [Q]"
+
+[node name="HeldItemLabel" type="Label" parent="RootUI" unique_id=1448360540]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -152.0
+offset_top = -87.0
+offset_right = -112.0
+offset_bottom = -64.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("3_sf5sa")
+theme_override_font_sizes/font_size = 19
+text = "Hand"
+
+[connection signal="pressed" from="RootUI/Clipboard/QuitButton" to="." method="_on_quit_button_pressed"]
+[connection signal="pressed" from="RootUI/Clipboard/XOut" to="." method="_on_x_out_pressed"]
+[connection signal="pressed" from="RootUI/Clipboard/SettingsButton" to="." method="_on_settings_button_pressed"]
+[connection signal="pressed" from="RootUI/QuitPanel/Yes" to="." method="_on_yes_pressed"]
+[connection signal="pressed" from="RootUI/QuitPanel/No" to="." method="_on_no_pressed"]
+[connection signal="pressed" from="RootUI/LevelSelect/LevelList/Level1" to="." method="_on_level_1_pressed"]
+[connection signal="pressed" from="RootUI/Report/ContinueButton" to="." method="_on_continue_button_pressed"]

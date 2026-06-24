@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dnaa74ucwq4y3"
+path="res://.godot/imported/paprika-slice.obj-4dfb10f175e59cc311ee9ff82b6559bb.mesh"
+
+[deps]
+
+files=["res://.godot/imported/paprika-slice.obj-4dfb10f175e59cc311ee9ff82b6559bb.mesh"]
+
+source_file="res://Assets/Kenny Assets/Food/OBJ format/paprika-slice.obj"
+dest_files=["res://.godot/imported/paprika-slice.obj-4dfb10f175e59cc311ee9ff82b6559bb.mesh", "res://.godot/imported/paprika-slice.obj-4dfb10f175e59cc311ee9ff82b6559bb.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

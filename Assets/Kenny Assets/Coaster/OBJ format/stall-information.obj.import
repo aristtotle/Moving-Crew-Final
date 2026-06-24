@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://7d8habfodj0o"
+path="res://.godot/imported/stall-information.obj-ffe2bfda05a63ffdf241ff13f12e3b57.mesh"
+
+[deps]
+
+files=["res://.godot/imported/stall-information.obj-ffe2bfda05a63ffdf241ff13f12e3b57.mesh"]
+
+source_file="res://Assets/Kenny Assets/Coaster/OBJ format/stall-information.obj"
+dest_files=["res://.godot/imported/stall-information.obj-ffe2bfda05a63ffdf241ff13f12e3b57.mesh", "res://.godot/imported/stall-information.obj-ffe2bfda05a63ffdf241ff13f12e3b57.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

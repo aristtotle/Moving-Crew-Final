@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cnvji8joxd6fc"
+path="res://.godot/imported/flower_purpleB.obj-96e10f78d6cb83a9b7ac16c751d79e0b.mesh"
+
+[deps]
+
+files=["res://.godot/imported/flower_purpleB.obj-96e10f78d6cb83a9b7ac16c751d79e0b.mesh"]
+
+source_file="res://Assets/Kenny Assets/Nature/OBJ format/flower_purpleB.obj"
+dest_files=["res://.godot/imported/flower_purpleB.obj-96e10f78d6cb83a9b7ac16c751d79e0b.mesh", "res://.godot/imported/flower_purpleB.obj-96e10f78d6cb83a9b7ac16c751d79e0b.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

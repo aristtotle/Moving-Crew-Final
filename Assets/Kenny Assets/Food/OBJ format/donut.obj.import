@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://chkcs6mhbmlsx"
+path="res://.godot/imported/donut.obj-bfa64e17945e6b77f2677d1db1baadcc.mesh"
+
+[deps]
+
+files=["res://.godot/imported/donut.obj-bfa64e17945e6b77f2677d1db1baadcc.mesh"]
+
+source_file="res://Assets/Kenny Assets/Food/OBJ format/donut.obj"
+dest_files=["res://.godot/imported/donut.obj-bfa64e17945e6b77f2677d1db1baadcc.mesh", "res://.godot/imported/donut.obj-bfa64e17945e6b77f2677d1db1baadcc.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

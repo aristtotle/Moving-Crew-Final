@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://cyls0fxqqmcdt"]
+
+[ext_resource type="PackedScene" uid="uid://coxeuvi1r3u6n" path="res://Assets/Building/GLB format/wall.glb" id="1_ciiqc"]
+
+[node name="Wall" type="Node3D" unique_id=1081018239]
+
+[node name="wall2" parent="." unique_id=1624313991 instance=ExtResource("1_ciiqc")]

@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://drtaoflece6el"]
+
+[ext_resource type="PackedScene" uid="uid://butefmv0meua7" path="res://Assets/Building/GLB format/roof-flat-square.glb" id="1_qburp"]
+
+[node name="Roof" type="Node3D" unique_id=990953928]
+
+[node name="roof-flat-square2" parent="." unique_id=1090545998 instance=ExtResource("1_qburp")]

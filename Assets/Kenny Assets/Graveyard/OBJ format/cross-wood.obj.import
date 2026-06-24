@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://ixnl6a7lysc1"
+path="res://.godot/imported/cross-wood.obj-6d9fdde7ff668d8b4bd5ce8ffb16dbdd.mesh"
+
+[deps]
+
+files=["res://.godot/imported/cross-wood.obj-6d9fdde7ff668d8b4bd5ce8ffb16dbdd.mesh"]
+
+source_file="res://Assets/Kenny Assets/Graveyard/OBJ format/cross-wood.obj"
+dest_files=["res://.godot/imported/cross-wood.obj-6d9fdde7ff668d8b4bd5ce8ffb16dbdd.mesh", "res://.godot/imported/cross-wood.obj-6d9fdde7ff668d8b4bd5ce8ffb16dbdd.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

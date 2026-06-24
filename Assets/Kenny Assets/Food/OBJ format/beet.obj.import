@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dbqh4dnvec7rk"
+path="res://.godot/imported/beet.obj-3d80c5bcf4bb6ab8a5fdefed0118f915.mesh"
+
+[deps]
+
+files=["res://.godot/imported/beet.obj-3d80c5bcf4bb6ab8a5fdefed0118f915.mesh"]
+
+source_file="res://Assets/Kenny Assets/Food/OBJ format/beet.obj"
+dest_files=["res://.godot/imported/beet.obj-3d80c5bcf4bb6ab8a5fdefed0118f915.mesh", "res://.godot/imported/beet.obj-3d80c5bcf4bb6ab8a5fdefed0118f915.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

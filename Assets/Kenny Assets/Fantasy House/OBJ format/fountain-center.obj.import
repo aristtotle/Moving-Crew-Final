@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://br5wp118vr1ou"
+path="res://.godot/imported/fountain-center.obj-61892c09c47a0d95a0106cd2934e6b53.mesh"
+
+[deps]
+
+files=["res://.godot/imported/fountain-center.obj-61892c09c47a0d95a0106cd2934e6b53.mesh"]
+
+source_file="res://Assets/Kenny Assets/Fantasy House/OBJ format/fountain-center.obj"
+dest_files=["res://.godot/imported/fountain-center.obj-61892c09c47a0d95a0106cd2934e6b53.mesh", "res://.godot/imported/fountain-center.obj-61892c09c47a0d95a0106cd2934e6b53.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,309 @@
+[gd_scene format=3 uid="uid://b5pfc3a8qd1k5"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_odanl"]
+size = Vector3(145.82, 200, 81.04)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pvll0"]
+albedo_color = Color(0.27332017, 0.12656245, 0.12701464, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_tb2vh"]
+top_radius = 13.785
+bottom_radius = 40.0
+height = 29.65
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_b1dda"]
+top_radius = 29.205
+bottom_radius = 50.0
+height = 30.0
+
+[sub_resource type="BoxMesh" id="BoxMesh_dnhtp"]
+size = Vector3(11.495, 1.59, 180)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ccqin"]
+size = Vector3(12, 1, 100)
+
+[sub_resource type="BoxMesh" id="BoxMesh_vgats"]
+size = Vector3(9.945, 73.28, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_pvll0"]
+size = Vector3(500, 164.35, 147.01)
+
+[sub_resource type="BoxMesh" id="BoxMesh_tb2vh"]
+size = Vector3(1500, 1, 1000)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_b1dda"]
+albedo_color = Color(0.20152658, 0.20152658, 0.20152658, 1)
+
+[node name="Temple" type="Node3D" unique_id=1053268355]
+
+[node name="DaMountain" type="StaticBody3D" parent="." unique_id=2106987572]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.4588366, 0)
+
+[node name="CSGMesh3D" type="CSGMesh3D" parent="DaMountain" unique_id=1564947383]
+transform = Transform3D(0.4838932, -0.4501269, 0.75048876, 0.06628873, 0.873966, 0.48144472, -0.8726129, -0.18321887, 0.45274457, -415.81512, 116.4375, 116.44005)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D11" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=1911419821]
+transform = Transform3D(0.8563662, 0.3893714, -0.33915624, -0.45985472, 0.8738417, -0.15790729, 0.23488405, 0.29118887, 0.9273826, -61.494324, 13.02301, -15.17363)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D6" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=610804146]
+transform = Transform3D(0.8453201, -0.23373209, 0.48042002, 0.24930494, 0.9678885, 0.032230347, -0.47252634, 0.09252606, 0.8764461, 89.480896, 8.4566345, -16.728592)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D31" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=1773185050]
+transform = Transform3D(0.83405566, -0.51930594, 0.18620594, 0.20324793, 0.60303074, 0.771391, -0.51287574, -0.6055369, 0.60850954, 191.3049, -216.71536, 88.40172)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D44" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=896734013]
+transform = Transform3D(0.96100676, -0.26568738, 0.07665594, 0.117965534, 0.6446208, 0.75534636, -0.25009966, -0.71685016, 0.6508274, 26.506287, -240.65955, 154.55823)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D45" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=925016767]
+transform = Transform3D(0.8700748, -0.46450624, 0.16493729, 0.22878435, 0.67694527, 0.6995735, -0.43660933, -0.5709459, 0.69526523, 84.194824, -218.84627, 115.53327)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D35" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=797849824]
+transform = Transform3D(0.83613664, -0.4202914, 0.3524635, 0.2287939, 0.85123396, 0.47228563, -0.49852648, -0.31425387, 0.8079084, 133.31552, -130.2623, 11.620148)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D36" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=840934848]
+transform = Transform3D(0.9643796, -0.18503392, 0.18903491, 0.08283144, 0.8899265, 0.4485188, -0.25121844, -0.41688448, 0.8735541, 218.76207, -104.1573, -27.816055)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D37" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=279969017]
+transform = Transform3D(0.94547856, -0.2778834, 0.16985735, 0.06834711, 0.67921776, 0.73074734, -0.31843275, -0.6792964, 0.6611788, 311.39227, -81.61623, -67.9462)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D46" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=2020243021]
+transform = Transform3D(0.79453516, -0.46310067, 0.39274925, 0.12502082, 0.75770414, 0.6405105, -0.59420866, -0.45980617, 0.65992016, 341.09296, -37.827103, -138.48996)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D38" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=680241442]
+transform = Transform3D(0.8991414, 0.4371191, 0.021720618, -0.339604, 0.6655294, 0.66463494, 0.2760687, -0.60497713, 0.7468529, 306.3719, -159.76405, 8.888947)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D49" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=1612912274]
+transform = Transform3D(0.98448586, 0.09612468, 0.14679176, -0.1699447, 0.7305505, 0.6613733, -0.043664694, -0.67605907, 0.73555285, 375.13052, -145.32718, -26.785645)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D32" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=2069022222]
+transform = Transform3D(0.93654466, -0.34559417, -0.058728173, 0.29350007, 0.6814397, 0.6704457, -0.19168235, -0.6451389, 0.73963094, 51.937195, -230.19781, 63.95578)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D33" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=965175001]
+transform = Transform3D(0.9446469, 0.32488096, -0.04576771, -0.2375294, 0.7734454, 0.5876749, 0.22632334, -0.54427403, 0.80780196, -72.34836, -156.29141, 15.015869)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D34" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=609729117]
+transform = Transform3D(0.9760039, 0.0055428147, 0.21768442, -0.09573847, 0.9087954, 0.4061094, -0.19557972, -0.41720486, 0.8875185, 27.860992, -103.78429, 34.07779)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D39" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=1579630185]
+transform = Transform3D(0.76675874, 0.63825595, 0.06863132, -0.3547243, 0.33216345, 0.8739785, 0.535025, -0.6944754, 0.48109454, -86.800476, -8.466949, 62.53833)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D40" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=1459421814]
+transform = Transform3D(0.63052666, -0.2735029, 0.7263836, 0.17918137, 0.96187097, 0.20663443, -0.7552029, -0.00013411604, 0.6554918, -40.7854, -127.69885, 102.97575)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D41" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=1300502566]
+transform = Transform3D(0.9956834, 0.08200112, 0.04349485, -0.08315456, 0.99621284, 0.025400288, -0.041247398, -0.028907523, 0.99873114, -135.06223, -121.70752, 182.11952)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D47" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=107730621]
+transform = Transform3D(0.9830628, -0.02468571, 0.18160447, -0.03329882, 0.9503385, 0.3094331, -0.18022451, -0.3102389, 0.93341947, -96.494995, -209.32434, 191.50006)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D42" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=1946019542]
+transform = Transform3D(0.38727185, 0.5310458, -0.7536655, -0.48996148, 0.8110112, 0.31968582, 0.78099906, 0.24546118, 0.5742736, -181.19788, -78.79126, 110.56598)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D43" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=576904624]
+transform = Transform3D(-0.2575112, 0.5393975, -0.8017101, -0.4745157, 0.6521655, 0.5911982, 0.8417387, 0.53266335, 0.08801244, -170.03882, -33.75998, 27.284302)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D21" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=1632425218]
+transform = Transform3D(-0.73300385, 0.51028186, -0.44979766, -0.2181367, 0.44999018, 0.8659822, 0.6442995, 0.7328855, -0.21853326, 16.644531, 230.80273, -252.37726)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D48" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=1271299933]
+transform = Transform3D(0.09902206, 0.9704844, -0.21989694, 0.21493833, 0.19490641, 0.95698184, 0.97159517, -0.14202696, -0.18929392, 53.972687, 245.99283, -174.28485)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D22" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=1071585419]
+transform = Transform3D(-0.97195953, 0.060073987, -0.22734477, -0.16746494, 0.5018757, 0.848573, 0.1650759, 0.86285114, -0.4777425, 80.272766, 229.16684, -272.48703)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D28" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=431897061]
+transform = Transform3D(-0.9460823, -0.2101763, 0.2464836, 0.09251762, 0.55390275, 0.827425, -0.3104331, 0.80561644, -0.50459254, 179.43446, 204.99396, -242.25925)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D23" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=368338604]
+transform = Transform3D(-0.2861995, 0.7136928, -0.6393224, -0.4631769, 0.4810478, 0.7443525, 0.838783, 0.50915265, 0.19289039, -57.456787, 187.27368, -169.91788)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D24" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=557188470]
+transform = Transform3D(0.0799261, 0.7457083, -0.66146165, -0.5029665, 0.6030859, 0.61912245, 0.8606022, 0.28320903, 0.42326865, -105.100006, 137.30804, -72.65552)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D25" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=1663571975]
+transform = Transform3D(-0.026441008, 0.9882471, 0.15056294, -0.9898758, -0.046894357, 0.13396454, 0.13945037, -0.14549688, 0.9794817, 15.281342, 96.13745, -14.493591)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D26" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=427280585]
+transform = Transform3D(0.52142286, 0.22114429, 0.82414395, -0.8145246, 0.4168295, 0.4034884, -0.25429833, -0.88167405, 0.39747196, 236.70871, 153.92096, -149.87558)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D29" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=1704973014]
+transform = Transform3D(0.8641646, 0.26609606, 0.42709693, -0.50039107, 0.36472094, 0.78523076, 0.05317548, -0.89228475, 0.44833106, 150.02893, 212.24509, -113.779144)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D30" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=1234184356]
+transform = Transform3D(0.96952766, 0.23270634, -0.076570734, -0.11622527, 0.7120691, 0.692423, 0.21565482, -0.6624241, 0.7174171, 50.120575, 191.26773, -61.9429)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D27" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=465673828]
+transform = Transform3D(0.0986243, 0.8941221, 0.43682855, -0.9924506, 0.12053445, -0.02264604, -0.072901346, -0.4312979, 0.8992595, 154.93648, 107.89438, -55.064575)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D7" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=138371896]
+transform = Transform3D(0.9622647, 0.034905195, 0.2698675, -0.038985595, 0.9991921, 0.00977277, -0.2693084, -0.01992505, 0.962848, 160.23215, 22.000732, -51.056732)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D8" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=738170918]
+transform = Transform3D(0.68519604, -0.23454235, 0.6895625, 0.21673313, 0.96950483, 0.114398666, -0.6953654, 0.07106544, 0.71513414, 241.28026, 42.068512, -98.64502)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D9" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=478094121]
+transform = Transform3D(0.13782832, -0.2162441, 0.96656203, 0.23366481, 0.9554289, 0.18043324, -0.9624988, 0.20098284, 0.18221381, 285.92188, 73.233795, -183.73422)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D10" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=1150790086]
+transform = Transform3D(-0.27511278, -0.1962634, 0.94116634, 0.6385704, 0.69450915, 0.33148846, -0.71870744, 0.69219774, -0.065740734, 277.05286, 98.25586, -239.2373)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D19" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=1114751962]
+transform = Transform3D(-0.6740797, -0.27556807, 0.68533117, 0.50133795, 0.51070184, 0.6984583, -0.54247254, 0.8143991, -0.20610136, 250.04663, 123.37753, -281.12225)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D20" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=1070475186]
+transform = Transform3D(-0.8751968, -0.18958315, 0.44507146, 0.2441594, 0.6211354, 0.74469936, -0.41763213, 0.7604271, -0.49732742, 180.95761, 158.91602, -336.12253)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D12" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=208471573]
+transform = Transform3D(-0.9169215, 0.2940304, -0.26981738, -0.070939735, 0.545257, 0.8352618, 0.39271212, 0.7850102, -0.47909924, 24.49939, 190.01614, -348.3093)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D13" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=650815629]
+transform = Transform3D(-0.9838074, -0.17865469, 0.014326066, -0.11529961, 0.6920653, 0.7125668, -0.13721806, 0.69937706, -0.70145786, 88.80815, 188.80545, -354.96597)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D14" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=1579661094]
+transform = Transform3D(-0.574293, 0.47393742, -0.6675111, -0.31871468, 0.62161237, 0.71555495, 0.75406146, 0.62368375, -0.20593677, -50.547302, 174.30664, -298.5158)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D15" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=1906422273]
+transform = Transform3D(-0.8211198, 0.2671636, -0.50436676, -0.31446287, 0.5256975, 0.79041445, 0.4763143, 0.8076296, -0.34764794, -102.175934, 147.99963, -243.6521)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D16" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=1740407383]
+transform = Transform3D(-0.37692297, 0.48094612, -0.79159355, -0.51124454, 0.6046258, 0.6107836, 0.77237165, 0.6349162, 0.017983347, -157.75, 113.44351, -173.27063)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D17" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=977570555]
+transform = Transform3D(0.2020257, 0.42497528, -0.882373, -0.68630856, 0.7041677, 0.18201111, 0.69868857, 0.5688089, 0.43392396, -166.56079, 56.197968, -90.50815)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D18" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=705424089]
+transform = Transform3D(0.63393575, 0.19739789, -0.7477699, -0.23260751, 0.9707752, 0.05906962, 0.7375764, 0.13649035, 0.66132563, -136.09558, 24.110992, -47.756958)
+mesh = SubResource("BoxMesh_odanl")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D2" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=1539043643]
+transform = Transform3D(0.4838931, 0.066288814, -0.8726129, -0.45012674, 0.8739662, -0.18321887, 0.75048864, 0.4814449, 0.45274454, 82.35788, 288.13644, -95.52176)
+mesh = SubResource("CylinderMesh_tb2vh")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D3" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=86243875]
+transform = Transform3D(0.4838931, 0.066288814, -0.8726129, -0.45012674, 0.8739662, -0.18321887, 0.75048864, 0.4814449, 0.45274454, 325.5594, -49.8797, -60.913055)
+mesh = SubResource("CylinderMesh_b1dda")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D4" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=428291484]
+transform = Transform3D(0.99808276, 0.044084594, -0.043445528, -0.06188047, 0.69567835, -0.71568316, -0.001326412, 0.71699953, 0.69707227, 323.04922, -115.79442, 33.701935)
+mesh = SubResource("BoxMesh_dnhtp")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D5" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=134240893]
+transform = Transform3D(0.93101835, 0.053496465, -0.36103064, -0.29457238, 0.6941686, -0.65677786, 0.21548063, 0.71782184, 0.66204214, 301.70065, -210.65791, 128.18788)
+mesh = SubResource("BoxMesh_ccqin")
+material = SubResource("StandardMaterial3D_pvll0")
+
+[node name="CSGMesh3D" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=236397161]
+transform = Transform3D(-0.2831734, 0.8947768, -0.34523734, -0.3520332, 0.23787203, 0.90525717, 0.89212453, 0.37787935, 0.24763244, -10.591736, 54.126343, 51.033295)
+mesh = SubResource("BoxMesh_vgats")
+
+[node name="CSGMesh3D50" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=1011680029]
+transform = Transform3D(0.435363, 0.81274664, -0.38717377, -0.3677483, 0.5531081, 0.74755186, 0.8217187, -0.1830739, 0.5396888, -27.605652, 125.449585, 27.027817)
+mesh = SubResource("BoxMesh_vgats")
+
+[node name="CSGMesh3D51" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=1984777485]
+transform = Transform3D(-0.016857982, 0.9209174, -0.38939553, -0.38833952, 0.35284564, 0.8512896, 0.92136276, 0.1655685, 0.35168034, 14.699951, 144.40796, 28.853195)
+mesh = SubResource("BoxMesh_vgats")
+
+[node name="CSGMesh3D52" type="CSGMesh3D" parent="DaMountain/CSGMesh3D" unique_id=1765434630]
+transform = Transform3D(0.48389307, 0.06628883, -0.8726129, -0.45012674, 0.8739662, -0.18321885, 0.75048864, 0.4814449, 0.45274454, 157.96336, -140.03204, -9.399811)
+operation = 2
+mesh = SubResource("BoxMesh_pvll0")
+
+[node name="Ground" type="StaticBody3D" parent="." unique_id=1994893147]
+
+[node name="CSGMesh3D" type="CSGMesh3D" parent="Ground" unique_id=177130403]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -291.2, 0, 0)
+mesh = SubResource("BoxMesh_tb2vh")
+material = SubResource("StandardMaterial3D_b1dda")

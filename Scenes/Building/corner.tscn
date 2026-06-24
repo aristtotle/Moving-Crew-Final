@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bhuaxooeq0umq"]
+
+[ext_resource type="PackedScene" uid="uid://d3rj0byfts1hc" path="res://Assets/Building/GLB format/wall-corner-column-bottom.glb" id="1_mmwc8"]
+
+[node name="Corner" type="Node3D" unique_id=699166082]
+
+[node name="wall-corner-column-bottom2" parent="." unique_id=52569888 instance=ExtResource("1_mmwc8")]

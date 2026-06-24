@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://be4do43kl2mx4"
+path="res://.godot/imported/meat-tenderizer.obj-8efd582028fe059caf9210f696ca6e7d.mesh"
+
+[deps]
+
+files=["res://.godot/imported/meat-tenderizer.obj-8efd582028fe059caf9210f696ca6e7d.mesh"]
+
+source_file="res://Assets/Kenny Assets/Food/OBJ format/meat-tenderizer.obj"
+dest_files=["res://.godot/imported/meat-tenderizer.obj-8efd582028fe059caf9210f696ca6e7d.mesh", "res://.godot/imported/meat-tenderizer.obj-8efd582028fe059caf9210f696ca6e7d.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

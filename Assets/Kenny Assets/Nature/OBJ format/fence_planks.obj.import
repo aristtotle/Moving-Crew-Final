@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bcx1kgmy1m2a2"
+path="res://.godot/imported/fence_planks.obj-e699d46cf3ff7e0069e26d654cf7db71.mesh"
+
+[deps]
+
+files=["res://.godot/imported/fence_planks.obj-e699d46cf3ff7e0069e26d654cf7db71.mesh"]
+
+source_file="res://Assets/Kenny Assets/Nature/OBJ format/fence_planks.obj"
+dest_files=["res://.godot/imported/fence_planks.obj-e699d46cf3ff7e0069e26d654cf7db71.mesh", "res://.godot/imported/fence_planks.obj-e699d46cf3ff7e0069e26d654cf7db71.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

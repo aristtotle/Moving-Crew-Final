@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://ddxpge4b0xc0d"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cpdu0"]
+size = Vector3(200, 6.04, 50)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7ggpg"]
+albedo_color = Color(0, 0.5743551, 0.18036711, 1)
+uv1_scale = Vector3(100, 100, 100)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_4eske"]
+material = SubResource("StandardMaterial3D_7ggpg")
+size = Vector2(200, 50)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cpdu0"]
+albedo_color = Color(0.54848826, 0.26737365, 9.62615e-08, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_4eske"]
+material = SubResource("StandardMaterial3D_cpdu0")
+size = Vector3(200, 40, 50)
+
+[node name="Ground" type="StaticBody3D" unique_id=1325236308]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=384636375]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.9986963, 0)
+shape = SubResource("BoxShape3D_cpdu0")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=590100174]
+mesh = SubResource("PlaneMesh_4eske")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=1898913077]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -20.103928, 0)
+mesh = SubResource("BoxMesh_4eske")

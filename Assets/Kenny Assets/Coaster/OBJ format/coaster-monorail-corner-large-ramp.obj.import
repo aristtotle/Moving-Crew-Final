@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cbw6v7s066q27"
+path="res://.godot/imported/coaster-monorail-corner-large-ramp.obj-f3a82927acb99cc6287a7403186cd00c.mesh"
+
+[deps]
+
+files=["res://.godot/imported/coaster-monorail-corner-large-ramp.obj-f3a82927acb99cc6287a7403186cd00c.mesh"]
+
+source_file="res://Assets/Kenny Assets/Coaster/OBJ format/coaster-monorail-corner-large-ramp.obj"
+dest_files=["res://.godot/imported/coaster-monorail-corner-large-ramp.obj-f3a82927acb99cc6287a7403186cd00c.mesh", "res://.godot/imported/coaster-monorail-corner-large-ramp.obj-f3a82927acb99cc6287a7403186cd00c.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

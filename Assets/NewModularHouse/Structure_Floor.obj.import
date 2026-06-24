@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cy1047lnx72dw"
+path="res://.godot/imported/Structure_Floor.obj-79005316455fa5d9c8e2fe657a478dc9.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Structure_Floor.obj-79005316455fa5d9c8e2fe657a478dc9.mesh"]
+
+source_file="res://Assets/NewModularHouse/Structure_Floor.obj"
+dest_files=["res://.godot/imported/Structure_Floor.obj-79005316455fa5d9c8e2fe657a478dc9.mesh", "res://.godot/imported/Structure_Floor.obj-79005316455fa5d9c8e2fe657a478dc9.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dwb37c58dwjau"
+path="res://.godot/imported/lily_large.obj-04f67a31923f8620d425911d4f121bbb.mesh"
+
+[deps]
+
+files=["res://.godot/imported/lily_large.obj-04f67a31923f8620d425911d4f121bbb.mesh"]
+
+source_file="res://Assets/Kenny Assets/Nature/OBJ format/lily_large.obj"
+dest_files=["res://.godot/imported/lily_large.obj-04f67a31923f8620d425911d4f121bbb.mesh", "res://.godot/imported/lily_large.obj-04f67a31923f8620d425911d4f121bbb.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

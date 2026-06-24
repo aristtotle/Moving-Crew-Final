@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://u73gl6rt85kw"]
+
+[ext_resource type="Script" uid="uid://co0ljtxka1x7l" path="res://Multiplayer/network_manager.gd" id="1_3qgvu"]
+[ext_resource type="Script" uid="uid://cy006uvidc4y" path="res://addons/tube/tube_client.gd" id="2_rfoaa"]
+[ext_resource type="Resource" uid="uid://bhyrr8nwsa513" path="res://Multiplayer/tube_context.tres" id="3_3ovj8"]
+
+[node name="NetworkManager" type="Node" unique_id=813311652]
+script = ExtResource("1_3qgvu")
+
+[node name="TubeClient" type="Node" parent="." unique_id=1750813580]
+script = ExtResource("2_rfoaa")
+context = ExtResource("3_3ovj8")
+metadata/_custom_type_script = "uid://cy006uvidc4y"

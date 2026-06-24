@@ -1,0 +1,144 @@
+[gd_scene format=3 uid="uid://8qgv7oj6un7i"]
+
+[ext_resource type="Script" uid="uid://bahtu2qgnf4ak" path="res://Scripts/Main/level_manager.gd" id="1_57uxi"]
+[ext_resource type="Script" uid="uid://bb2gg8q2re4iu" path="res://Multiplayer/player_spawn.gd" id="2_r8hrg"]
+[ext_resource type="PackedScene" uid="uid://dj5ksi3haj11" path="res://Scenes/Player/player.tscn" id="3_yl3es"]
+[ext_resource type="PackedScene" uid="uid://l0dni2fj2ayi" path="res://Scenes/Main/truck.tscn" id="4_t5frj"]
+[ext_resource type="Script" uid="uid://c6roxmm7vsa4s" path="res://Scripts/Main/drop_zone.gd" id="5_qlqn1"]
+[ext_resource type="Texture2D" uid="uid://kdh7r1kbjmrj" path="res://Assets/Ground Texture/building facade.png" id="5_r8hrg"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_oixat"]
+
+[sub_resource type="Sky" id="Sky_5x868"]
+sky_material = SubResource("ProceduralSkyMaterial_oixat")
+
+[sub_resource type="Environment" id="Environment_xlv07"]
+background_mode = 2
+sky = SubResource("Sky_5x868")
+
+[sub_resource type="BoxMesh" id="BoxMesh_ch1so"]
+size = Vector3(200, 40, 400)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ip27g"]
+albedo_color = Color(0.38170326, 0.38170323, 0.38170323, 1)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_xbwec"]
+data = PackedVector3Array(-100, 20, -200, -100, -20, -200, 100, -20, -200, -100, 20, 200, -100, -20, 200, -100, -20, -200, -100, -20, 200, 100, -20, 200, -100, -20, -200, -100, 20, -200, -100, 20, 200, -100, -20, -200, -100, 20, 200, -100, 20, -200, 100, 20, -200, -100, 20, 200, 100, 20, 200, -100, -20, 200, 100, -20, 200, 100, -20, -200, -100, -20, -200, 100, 20, -200, 100, -20, -200, 100, -20, 200, 100, 20, 200, 100, -20, 200, -100, -20, 200, 100, 20, -200, -100, 20, -200, 100, -20, -200, 100, 20, 200, -100, 20, 200, 100, 20, -200, 100, 20, 200, 100, 20, -200, 100, -20, 200)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ip4pl"]
+size = Vector3(1300, 130, 90)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_1wflc"]
+height = 4.83
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yl3es"]
+albedo_texture = ExtResource("5_r8hrg")
+uv2_scale = Vector3(10, 10, 10)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_k0lih"]
+size = Vector3(56.854443, 7.3408203, 9.006775)
+
+[node name="Traffic" type="Node3D" unique_id=2064029853]
+
+[node name="LevelManager" type="Node" parent="." unique_id=522389428]
+script = ExtResource("1_57uxi")
+level_name = "Mountain"
+
+[node name="MultiplayerSpawner" type="MultiplayerSpawner" parent="." unique_id=657936255]
+_spawnable_scenes = PackedStringArray("uid://dj5ksi3haj11")
+spawn_path = NodePath("..")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1615449678]
+environment = SubResource("Environment_xlv07")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1045017988]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 2.9028645, 0, 205.6445)
+light_energy = 1.2
+shadow_enabled = true
+
+[node name="ObjectSpawnPoints" type="Node" parent="." unique_id=705364178]
+
+[node name="Marker3D" type="Marker3D" parent="ObjectSpawnPoints" unique_id=419883063]
+transform = Transform3D(0.8660254, 0, -0.5, 0, 1, 0, 0.5, 0, 0.8660254, -0.8429909, 1.2, -1.1519623)
+
+[node name="Marker3D2" type="Marker3D" parent="ObjectSpawnPoints" unique_id=1715713300]
+transform = Transform3D(0.8660254, 0, -0.5, 0, 1, 0, 0.5, 0, 0.8660254, -0.8429909, 1.2, -3.951962)
+
+[node name="Marker3D3" type="Marker3D" parent="ObjectSpawnPoints" unique_id=1441754809]
+transform = Transform3D(0.8660254, 0, -0.5, 0, 1, 0, 0.5, 0, 0.8660254, 0.7570095, 1.2, -0.3519621)
+
+[node name="Marker3D4" type="Marker3D" parent="ObjectSpawnPoints" unique_id=761896850]
+transform = Transform3D(0.8660254, 0, 0.5, 0, 1, 0, -0.5, 0, 0.8660254, 0.3570099, 1.2, 1.2480373)
+
+[node name="Marker3D5" type="Marker3D" parent="ObjectSpawnPoints" unique_id=1737500557]
+transform = Transform3D(0.8660254, 0, -0.5, 0, 1, 0, 0.5, 0, 0.8660254, -2.0429916, 1.2, 0.4480381)
+
+[node name="Marker3D6" type="Marker3D" parent="ObjectSpawnPoints" unique_id=1633275937]
+transform = Transform3D(0.8660254, 0, 0.5, 0, 1, 0, -0.5, 0, 0.8660254, 0.95701027, 1.2, -2.5519624)
+
+[node name="Marker3D7" type="Marker3D" parent="ObjectSpawnPoints" unique_id=351728427]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.64299, 1.2, -1.1519623)
+
+[node name="Marker3D8" type="Marker3D" parent="ObjectSpawnPoints" unique_id=1081529601]
+transform = Transform3D(0.8660254, 0, -0.5, 0, 1, 0, 0.5, 0, 0.8660254, -2.64299, 1.2, -2.951962)
+
+[node name="Marker3D9" type="Marker3D" parent="ObjectSpawnPoints" unique_id=259474793]
+transform = Transform3D(0.8660254, 0, 0.5, 0, 1, 0, -0.5, 0, 0.8660254, -4.4429913, 1.2, -4.351963)
+
+[node name="PlayerSpawn" type="Node" parent="." unique_id=345520769 node_paths=PackedStringArray("spawn_points")]
+script = ExtResource("2_r8hrg")
+player_scene = ExtResource("3_yl3es")
+spawn_points = [NodePath("SpawnPoint1"), NodePath("SpawnPoint2")]
+
+[node name="SpawnPoint1" type="Marker3D" parent="PlayerSpawn" unique_id=242798497]
+transform = Transform3D(-0.9659258, 0, -0.25881913, 0, 1, 0, 0.25881913, 0, -0.9659258, 4.9984465, 1.8653355, -14.721867)
+
+[node name="SpawnPoint2" type="Marker3D" parent="PlayerSpawn" unique_id=822485278]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.377651, 1.456026, -11.165372)
+
+[node name="SpawnedObjects" type="Node3D" parent="." unique_id=884412855]
+
+[node name="Truck" parent="." unique_id=1546329487 instance=ExtResource("4_t5frj")]
+transform = Transform3D(-0.8548394, 0, 0.51889265, 0, 1, 0, -0.51889265, 0, -0.8548394, 5.129965, 0, -9.660332)
+
+[node name="Ground" type="StaticBody3D" parent="." unique_id=521153968]
+
+[node name="CSGMesh3D" type="CSGMesh3D" parent="Ground" unique_id=1698067898]
+transform = Transform3D(6.9831185, 0, 0, 0, 1, 0, 0, 0, 1, 0, -20.03641, 118.07449)
+mesh = SubResource("BoxMesh_ch1so")
+material = SubResource("StandardMaterial3D_ip27g")
+
+[node name="CSGBakedCollisionShape3D" type="CollisionShape3D" parent="Ground" unique_id=2068016323]
+transform = Transform3D(6.9831185, 0, 0, 0, 1, 0, 0, 0, 1, 0, -20.03641, 118.07449)
+shape = SubResource("ConcavePolygonShape3D_xbwec")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=751227278]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 8.465504)
+
+[node name="CSGMesh3D" type="CSGMesh3D" parent="StaticBody3D" unique_id=156591114]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.11729285, 0, 64.38353, 31.73352)
+mesh = SubResource("BoxMesh_ip4pl")
+
+[node name="CSGMesh3D" type="CSGMesh3D" parent="StaticBody3D/CSGMesh3D" unique_id=2009526252]
+transform = Transform3D(17.932478, 0, 0, 0, -8.678269e-07, -44.91383, 0, 19.853565, -1.9632462e-06, 0, -67.752396, -1.649353)
+operation = 2
+mesh = SubResource("CylinderMesh_1wflc")
+
+[node name="CSGMesh3D2" type="CSGMesh3D" parent="StaticBody3D" unique_id=424603274]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.13986681, 0, 64.38353, 314.73206)
+mesh = SubResource("BoxMesh_ip4pl")
+material = SubResource("StandardMaterial3D_yl3es")
+
+[node name="DropZones" type="Node3D" parent="." unique_id=124423055]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 290.66257)
+
+[node name="OtherSideOfTheStreet" type="Area3D" parent="DropZones" unique_id=1586468871 node_paths=PackedStringArray("level_manager")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.901069, 0, 10.305986)
+script = ExtResource("5_qlqn1")
+accepted_types = Array[String](["box"])
+objective_type = Array[String](["box"])
+level_manager = NodePath("")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DropZones/OtherSideOfTheStreet" unique_id=1170308534]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.654112, 3.1704102, 9.26413)
+shape = SubResource("BoxShape3D_k0lih")

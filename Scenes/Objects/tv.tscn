@@ -1,0 +1,108 @@
+[gd_scene format=4 uid="uid://0wrv03af4p38"]
+
+[ext_resource type="Script" uid="uid://c45uqpgbgre5y" path="res://Scripts/Objects/tv.gd" id="1_2hhwj"]
+[ext_resource type="Script" uid="uid://dj2gka2mrcrvm" path="res://Scripts/Objects/grab_anchor.gd" id="2_ikd0a"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7t5i7"]
+resource_name = "metalDark"
+albedo_color = Color(0.5890212, 0.65628237, 0.65628237, 1)
+emission_enabled = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tbm43"]
+resource_name = "metal"
+albedo_color = Color(0.8759255, 0.917687, 0.9258912, 1)
+emission_enabled = true
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_q5wlm"]
+_surfaces = [{
+"aabb": AABB(-0.3424, 0, -0.0642, 0.6848, 0.45475, 0.1284),
+"format": 34896613377,
+"index_count": 210,
+"index_data": PackedByteArray("AAABAAIAAgABAAMAAQAAAAQAAwABAAQAAwAFAAIABQAGAAIABwAFAAMABgAFAAcAAwAEAAgACAAJAAMACgAIAAQACQAIAAoAAwALAAcACwADAAkABwALAAAACQAMAAsADAAAAAsADAAEAAAADQAMAAkABAAMAA0ACgAOAAkACQAOAA0ABAAPAAoADQAPAAQADgAKABAAEAANAA4ACgAPABEAEQAQAAoADwANABIADwASABEAEAATAA0AEwASAA0AFAATABAAEgATABQAEAAVABQAFAAWABIAFwAVABAAEAARABcAFwARABIAEgAWABcAAAAYAAcAAgAYAAAAGQAYAAIABwAYABoAGAAZABoAAgAbABkAGgAZABsAHAAbAAIAGwAcABoABgAcAAIAGgAdAAcABwAdAAYAHQAaAB4ABgAdAB4AHwAaABwAHwAeABoAHAAGACAAIAAfABwAIQAgAAYABgAeACEAIgAfACAAHgAfACIAIAAjACIAIwAgACEAIgAkAB4AIQAlACMAIgAjACUAJQAhAB4AJQAkACIAHgAkACUA"),
+"name": "metalDark",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 38,
+"vertex_data": PackedByteArray("/4xNhfF3AAD/ck2F8XcAAP9yTYWbUgAA/3JxcvF3AAAAAP//8XcAAP9ycXKbYgAA/3IMDJtiAAD/jHFym2IAAAAAJyfxdwAA//8nJ/F3AAAAACcnVLUAAP+McXLxdwAA//////F3AAD/////VLUAAP//JydUtQAAAAD//1S1AADe/NwrVLUAACAD3CtUtQAAIANJ+1S1AADe/En7VLUAAN78SfuqqgAA3vzcK6qqAAAgA0n7qqoAACAD3CuqqgAA/4xNhZtSAAD/jMN6Ri0AAP+MDAxGLQAA/3LDekYtAAD/cgwMRi0AAP+MDAybYgAA/7sMDP/fAAD/uwwMqgoAAP9DDAyqCgAA/0MMDP/fAAD/wQAAAAAAAP89AAAAAAAA/8EAAP//AAD/PQAA//8AAA==")
+}, {
+"aabb": AABB(-0.33403495, 0.077915035, 0.0214, 0.6680699, 0.36846992, 1e-05),
+"format": 34896613377,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAgADAAAA"),
+"name": "metal",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("/////wAAAAD//wAAAAAAAAAAAAAAAAAAAAD//wAAAAA=")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_swl4i"]
+resource_name = "televisionModern_Mesh televisionModern"
+_surfaces = [{
+"aabb": AABB(-0.3424, 0, -0.0642, 0.6848, 0.45475, 0.1284),
+"attribute_data": PackedByteArray("/4xdhv9yXYb/csiA/4zIgHx+AAD/iQAA/4nWcnx+1nL/uxSL/8ENk/89DZP/QxSL/5Esn/+XJqf/Zyan/2ksn978i48gA4uPIAPzjd78843/PW50/8FudP/BtZr/PbWa///WcgAA1nLe/Fdw//8AACADV3De/H4CAAAAACADfgL//9ZyAADWcv+M9kr//wAA/3L2Sv+M+UAAAAAA/3L5QIKB1nL/ddZy/3UAAIKBAAD/d1dw/3VXcP91fgL/d34C/4yORv+MMIH/cjCB/3KORv9D7JX/QwZ2/3Isg/+77JX/cjN7/4wsg/+7Bnb/jDN7/3Isg/+MLIP/jF2G/3Jdhv+XJqf/Zyan/20sn/+VLJ8AAF2G//9dhv//i48AAIuPfHf5QHx++UB8fvZKfHr2Snx6MIF8cDCBfHCORiAD843e/PON3vyLjyADi4//u6KF/8E2jP89Noz/Q6KF//+LjwAAi48AAF2G//9dhv+HfgL/iX4C/4lXcP+HV3D/jPZK/4wwgf9yMIH/cvZKgo8wgYKFMIGChfZKgoj5QIKPjkaCgflAgoH2Sv+Mc1r/jFhi/3JYYv9yc1o="),
+"format": 34896613399,
+"index_count": 210,
+"index_data": PackedByteArray("AAABAAIAAgADAAAABAAFAAYABgAHAAQACAAJAAoACgALAAgADAANAA4ADgAPAAwAEAARABIAEgATABAAFAAVABYAFgAXABQAGAAZABoAGgAbABgAHAAaABkAGgAdABsAGQAeABwAHQAfABsAHgAfABwAHgAbAB8AIAAhACIAIgAjACAAJAAiACEAIgAlACMAIQAmACQAJQAnACMAJgAnACQAJgAjACcAKAApACoAKgArACgALAAtAC4ALgAvACwAMAAxADIAMgAzADAANAA1ADYANgA3ADQAOAA2ADUANgA5ADcANQA6ADgAOQA7ADcAOgA7ADgAOgA3ADsAPAA9AD4APgA/ADwAQABBAEIAQgBDAEAARABFAEYARgBHAEQASABJAEoASgBLAEgASwBMAEgATABNAEgATQBOAEgATwBQAFEAUQBSAE8AUwBUAFUAVQBWAFMAVwBYAFkAWQBaAFcAWwBcAF0AXQBeAFsAXwBgAGEAYQBiAF8AYwBkAGUAZQBmAGMAZgBnAGMAaABmAGUAZQBpAGgAagBrAGwAbABtAGoA"),
+"material": SubResource("StandardMaterial3D_7t5i7"),
+"name": "metalDark",
+"primitive": 3,
+"uv_scale": Vector4(26.96063, 33.807087, 0, 0),
+"vertex_count": 110,
+"vertex_data": PackedByteArray("/4xNhfF3/7//ck2F8Xf/v/9yTYWbUv+//4xNhZtS/78AAP//8Xf/vwAA//9Utf+/AAAnJ1S1/78AACcn8Xf/v/+7DAz/3zea/8EAAP//N5r/PQAA//83mv9DDAz/3zea/0MMDP/fFMT/PQAA//8UxP89AAAAABTE/0MMDKoKFMTe/NwrVLX/vyAD3CtUtf+/IAPcK6qq/7/e/Nwrqqr/v//BAAAAAP///z0AAAAA////PQAA///////BAAD///////8nJ1S1AIAAACcnVLUAgN783CtUtQCA/////1S1AIAgA9wrVLUAgN78SftUtQCAAAD//1S1AIAgA0n7VLUAgAAAJyfxd/////8nJ/F3////cnFy8Xf//wAA///xd////4xxcvF3////ck2F8Xf////////xd////4xNhfF3/////ycn8Xf/v///JydUtf+//////1S1/7//////8Xf/vyAD3Cuqqv+/IAPcK1S1/78gA0n7VLX/vyADSfuqqv+//3LDekYt////cgwMRi3///+MDAxGLf///4zDekYt////QwwM/9//v/9DDAyqCv+//3IMDJti/7//uwwM/9//v/9yDAxGLf+//4wMDJti/7//uwwMqgr/v/+MDAxGLf+//4xxcpti////cnFym2L///9ycXLxd////4xxcvF3////wQAAAAAUxP/BAAD//xTE/7sMDP/fFMT/uwwMqgoUxP//Jyfxd///AAAnJ/F3//8AACcnVLX/////JydUtf///3JNhZtS/7//ck2F8Xf/v/9ycXLxd/+//3Jxcpti/7//cgwMm2L/v/9yDAxGLf+//3LDekYt/7/e/En7qqr//yADSfuqqv//IANJ+1S1///e/En7VLX///9DDAyqCv///z0AAAAA////wQAAAAD///+7DAyqCv///////1S1/78AAP//VLX/vwAA///xd/+///////F3/7/e/En7qqr/v978SftUtf+/3vzcK1S1/7/e/Nwrqqr/v/+McXKbYgCA/4wMDJtiAID/cgwMm2IAgP9ycXKbYgCA/4wMDEYt/7//jAwMm2L/v/+McXKbYv+//4xNhZtS/7//jMN6Ri3/v/+MTYXxd/+//4xxcvF3/7//ck2Fm1L///9yw3pGLf///4zDekYt////jE2Fm1L//////3////9/////f////3//f////3////9/////f///////f////3////9/////f5mZzMyZmczMmZnMzJmZzMz///9/////f////3////9//3//P/9//z//f/8//3//P/9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/////f////3////9///////9/////f////3////9/////f////3////9/////f/9//z//f/8//3//P/9//z8ys5kZMrOZGTKzmRkys5kZ/3//P/9//z//f/8//3//P/9//v//f////3////9//v//f////3////9//v//f/8//3//P/9//z//f/8//3/38f9/9/H/f/fx/3/38f///3////9/////f////3//f////3////9/////f////3////9/////f////3////9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/f4Ha/3+B2v9/gdr/f4Ha")
+}, {
+"aabb": AABB(-0.33403495, 0.077915035, 0.0214, 0.6680699, 0.36846992, 1e-05),
+"attribute_data": PackedByteArray("//8AAP//B3AAAAdwAAAAAA=="),
+"format": 34896613399,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAgADAAAA"),
+"material": SubResource("StandardMaterial3D_tbm43"),
+"name": "metal",
+"primitive": 3,
+"uv_scale": Vector4(26.301966, 33.148422, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("/////wAAAID//wAAAAAAgAAAAAAAAACAAAD//wAAAID/f////3////9/////f///")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_q5wlm")
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_jxgeb"]
+points = PackedVector3Array(-0.18474475, -0.0053891838, -0.06963492, 0.3289867, 0.44930583, 0.0267, 0.18474475, 0.005498752, 0.07167301, -0.3289867, 0.44930583, 0.0267, -0.18474475, -0.0053891838, 0.07167301, 0.18474475, -0.0053891838, -0.06963492, -0.32197532, 0.44459552, -0.0039999997, -0.32769468, 0.0696, 0.026599145, 0.32197532, 0.44459552, -0.0039999997, 0.32769468, 0.0696, 0.026599145, 0.17391746, 0.027228847, -0.06963492, -0.32197532, 0.07236967, -0.0039999997, 0.32197532, 0.07236967, -0.0039999997, 0.18474475, -0.0053891838, 0.07167301, -0.17391746, 0.027228847, -0.06963492, -0.18474475, 0.005498752, 0.07167301, 0.18474475, 0.005498752, -0.06963492, -0.18474475, 0.005498752, -0.06963492)
+
+[sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_4537k"]
+properties/0/path = NodePath(".:position")
+properties/0/spawn = true
+properties/0/replication_mode = 1
+properties/1/path = NodePath(".:rotation")
+properties/1/spawn = true
+properties/1/replication_mode = 1
+properties/2/path = NodePath(".:linear_velocity")
+properties/2/spawn = false
+properties/2/replication_mode = 1
+properties/3/path = NodePath(".:angular_velocity")
+properties/3/spawn = false
+properties/3/replication_mode = 1
+
+[node name="TV" type="RigidBody3D" unique_id=1670916180]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+script = ExtResource("1_2hhwj")
+
+[node name="televisionModern(Clone)" type="MeshInstance3D" parent="." unique_id=1573303673]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 0, 0, 0)
+mesh = SubResource("ArrayMesh_swl4i")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=51291958]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_jxgeb")
+
+[node name="AnchorL" type="Marker3D" parent="." unique_id=440638406 groups=["grab_anchor"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.47845507, 0.004184842, 0.016975462)
+script = ExtResource("2_ikd0a")
+
+[node name="AnchorR" type="Marker3D" parent="." unique_id=2091946638 groups=["grab_anchor"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5000813, 0.012652993, 0.005761564)
+script = ExtResource("2_ikd0a")
+
+[node name="MultiplayerSynchronizer" type="MultiplayerSynchronizer" parent="." unique_id=293320653]
+replication_config = SubResource("SceneReplicationConfig_4537k")

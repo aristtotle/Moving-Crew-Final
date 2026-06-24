@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://qr315rdlul4o"]
+
+[ext_resource type="ArrayMesh" uid="uid://dswm8gxo70msg" path="res://Assets/Objects/OBJ format/floorHalf.obj" id="1_c777k"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_c777k"]
+points = PackedVector3Array(-0.50793654, -0.007936507, -0.0077376366, 0.015873015, 0.055549346, 1.0077376, 0.015873015, -0.007936507, 1.0077376, 0.015873015, 0.055549346, -0.0077376366, -0.50793654, 0.055549346, 1.0077376, -0.50793654, -0.007936507, 1.0077376, 0.015873015, -0.007936507, -0.0077376366, -0.50793654, 0.055549346, -0.0077376366)
+
+[node name="FloorHalf" type="StaticBody3D" unique_id=272019948]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=324775665]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+mesh = ExtResource("1_c777k")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=693408483]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_c777k")

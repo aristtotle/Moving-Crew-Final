@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dnfpv2pe7dc6n"]
+
+[ext_resource type="PackedScene" uid="uid://deuxfew38eh3g" path="res://Assets/Building/GLB format/stairs-open.glb" id="1_b828d"]
+
+[node name="Stairs" type="Node3D" unique_id=344131777]
+transform = Transform3D(1.7, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="stairs-open2" parent="." unique_id=275011336 instance=ExtResource("1_b828d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.007892132, 0, 0.008259296)

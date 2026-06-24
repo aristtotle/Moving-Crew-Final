@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://deyxqieqt25yy"
+path="res://.godot/imported/wall-wood-detail-horizontal.obj-15d5134fa8cec3053e7b9cf952836acf.mesh"
+
+[deps]
+
+files=["res://.godot/imported/wall-wood-detail-horizontal.obj-15d5134fa8cec3053e7b9cf952836acf.mesh"]
+
+source_file="res://Assets/Kenny Assets/Fantasy House/OBJ format/wall-wood-detail-horizontal.obj"
+dest_files=["res://.godot/imported/wall-wood-detail-horizontal.obj-15d5134fa8cec3053e7b9cf952836acf.mesh", "res://.godot/imported/wall-wood-detail-horizontal.obj-15d5134fa8cec3053e7b9cf952836acf.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b4f0xkugyqp0p"
+path="res://.godot/imported/stone_smallTopA.obj-305b05cbadb8b4bf7f1dd30579a4a70a.mesh"
+
+[deps]
+
+files=["res://.godot/imported/stone_smallTopA.obj-305b05cbadb8b4bf7f1dd30579a4a70a.mesh"]
+
+source_file="res://Assets/Kenny Assets/Nature/OBJ format/stone_smallTopA.obj"
+dest_files=["res://.godot/imported/stone_smallTopA.obj-305b05cbadb8b4bf7f1dd30579a4a70a.mesh", "res://.godot/imported/stone_smallTopA.obj-305b05cbadb8b4bf7f1dd30579a4a70a.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

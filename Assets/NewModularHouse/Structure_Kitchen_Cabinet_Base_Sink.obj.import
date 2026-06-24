@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dxnafngtwqc3k"
+path="res://.godot/imported/Structure_Kitchen_Cabinet_Base_Sink.obj-d96b5b08edbf53bc848f290cd6040e87.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Structure_Kitchen_Cabinet_Base_Sink.obj-d96b5b08edbf53bc848f290cd6040e87.mesh"]
+
+source_file="res://Assets/NewModularHouse/Structure_Kitchen_Cabinet_Base_Sink.obj"
+dest_files=["res://.godot/imported/Structure_Kitchen_Cabinet_Base_Sink.obj-d96b5b08edbf53bc848f290cd6040e87.mesh", "res://.godot/imported/Structure_Kitchen_Cabinet_Base_Sink.obj-d96b5b08edbf53bc848f290cd6040e87.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cmi3b0f1rnr8c"
+path="res://.godot/imported/styrofoam-dinner.obj-c25bacdd2bf8a95bd64eaefb763c6e30.mesh"
+
+[deps]
+
+files=["res://.godot/imported/styrofoam-dinner.obj-c25bacdd2bf8a95bd64eaefb763c6e30.mesh"]
+
+source_file="res://Assets/Kenny Assets/Food/OBJ format/styrofoam-dinner.obj"
+dest_files=["res://.godot/imported/styrofoam-dinner.obj-c25bacdd2bf8a95bd64eaefb763c6e30.mesh", "res://.godot/imported/styrofoam-dinner.obj-c25bacdd2bf8a95bd64eaefb763c6e30.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,118 @@
+[gd_scene format=3 uid="uid://y6vx2nkjw47c"]
+
+[ext_resource type="PackedScene" uid="uid://l0dni2fj2ayi" path="res://Scenes/Main/truck.tscn" id="1_glyba"]
+[ext_resource type="Script" uid="uid://bahtu2qgnf4ak" path="res://Scripts/Main/level_manager.gd" id="2_obil5"]
+[ext_resource type="Script" uid="uid://bb2gg8q2re4iu" path="res://Multiplayer/player_spawn.gd" id="3_tgmdk"]
+[ext_resource type="PackedScene" uid="uid://dj5ksi3haj11" path="res://Scenes/Player/player.tscn" id="4_s0uw8"]
+[ext_resource type="Script" uid="uid://c6roxmm7vsa4s" path="res://Scripts/Main/drop_zone.gd" id="5_qoo52"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_0o84e"]
+size = Vector3(200, 1, 200)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ehvp4"]
+albedo_color = Color(0.27387273, 0.27387273, 0.27387273, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cqu7p"]
+size = Vector3(10.220154, 3.2080078, 8.984253)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jy6ud"]
+size = Vector3(9.210205, 2.5909424, 9.9646)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_oh64b"]
+size = Vector3(9.8, 2.920044, 5.6)
+
+[node name="Moon" type="Node3D" unique_id=1674112177]
+
+[node name="CSGMesh3D" type="CSGMesh3D" parent="." unique_id=1445819512]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.26311338, 0)
+mesh = SubResource("BoxMesh_0o84e")
+material = SubResource("StandardMaterial3D_ehvp4")
+
+[node name="Truck" parent="." unique_id=1546329487 instance=ExtResource("1_glyba")]
+transform = Transform3D(0.7174701, 0, -0.6965893, 0, 1, 0, 0.6965893, 0, 0.7174701, -6.5371647, 0.24361038, 5.1955957)
+
+[node name="LevelManager" type="Node" parent="." unique_id=596568891]
+script = ExtResource("2_obil5")
+
+[node name="MultiplayerSpawner" type="MultiplayerSpawner" parent="." unique_id=1597337232]
+_spawnable_scenes = PackedStringArray("uid://dj5ksi3haj11")
+spawn_path = NodePath("..")
+
+[node name="PlayerSpawn" type="Node" parent="." unique_id=1609222416 node_paths=PackedStringArray("spawn_points")]
+script = ExtResource("3_tgmdk")
+player_scene = ExtResource("4_s0uw8")
+spawn_points = [NodePath("SpawnPoint1"), NodePath("SpawnPoint2")]
+
+[node name="SpawnPoint1" type="Marker3D" parent="PlayerSpawn" unique_id=526207481]
+transform = Transform3D(0.32051378, 0, 0.94724387, 0, 1, 0, -0.94724387, 0, 0.32051378, -4.800742, 1.8653355, -12.82526)
+
+[node name="SpawnPoint2" type="Marker3D" parent="PlayerSpawn" unique_id=821379]
+transform = Transform3D(-0.55475736, 0, -0.8320122, 0, 1, 0, 0.8320122, 0, -0.55475736, -8.707065, 1.456026, -8.525664)
+
+[node name="SpawnedObjects" type="Node3D" parent="." unique_id=248570232]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.116066, 0, 29.548077)
+
+[node name="ObjectSpawnPoints" type="Node" parent="." unique_id=367435041]
+
+[node name="Marker3D" type="Marker3D" parent="ObjectSpawnPoints" unique_id=614471486]
+transform = Transform3D(0.8660254, 0, -0.5, 0, 1, 0, 0.5, 0, 0.8660254, 5.0684357, 1.2, 2.205011)
+
+[node name="Marker3D2" type="Marker3D" parent="ObjectSpawnPoints" unique_id=1539602504]
+transform = Transform3D(0.8660254, 0, -0.5, 0, 1, 0, 0.5, 0, 0.8660254, 5.0684357, 1.2, -0.5949888)
+
+[node name="Marker3D3" type="Marker3D" parent="ObjectSpawnPoints" unique_id=921322783]
+transform = Transform3D(0.8660254, 0, -0.5, 0, 1, 0, 0.5, 0, 0.8660254, 6.668436, 1.2, 3.0050108)
+
+[node name="Marker3D4" type="Marker3D" parent="ObjectSpawnPoints" unique_id=107929992]
+transform = Transform3D(0.8660254, 0, 0.5, 0, 1, 0, -0.5, 0, 0.8660254, 6.2684364, 1.2, 4.605011)
+
+[node name="Marker3D5" type="Marker3D" parent="ObjectSpawnPoints" unique_id=415620297]
+transform = Transform3D(0.8660254, 0, -0.5, 0, 1, 0, 0.5, 0, 0.8660254, 3.8684359, 1.2, 3.8050108)
+
+[node name="Marker3D6" type="Marker3D" parent="ObjectSpawnPoints" unique_id=1084482042]
+transform = Transform3D(0.8660254, 0, 0.5, 0, 1, 0, -0.5, 0, 0.8660254, 6.868437, 1.2, 0.8050108)
+
+[node name="Marker3D7" type="Marker3D" parent="ObjectSpawnPoints" unique_id=2106171257]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2684355, 1.2, 2.205011)
+
+[node name="Marker3D8" type="Marker3D" parent="ObjectSpawnPoints" unique_id=188829914]
+transform = Transform3D(0.8660254, 0, -0.5, 0, 1, 0, 0.5, 0, 0.8660254, 3.2684355, 1.2, 0.40501118)
+
+[node name="Marker3D9" type="Marker3D" parent="ObjectSpawnPoints" unique_id=1703271578]
+transform = Transform3D(0.8660254, 0, 0.5, 0, 1, 0, -0.5, 0, 0.8660254, 1.4684353, 1.2, -0.9949899)
+
+[node name="DropZones" type="Node3D" parent="." unique_id=1976360074]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.116066, 0, 29.548077)
+
+[node name="Bedroom" type="Area3D" parent="DropZones" unique_id=1889171443 node_paths=PackedStringArray("level_manager")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.901069, 0, 10.305986)
+script = ExtResource("5_qoo52")
+accepted_types = Array[String](["box"])
+objective_type = Array[String](["box"])
+level_manager = NodePath("")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DropZones/Bedroom" unique_id=771093042]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.68569946, 1.1040039, -0.093444824)
+shape = SubResource("BoxShape3D_cqu7p")
+
+[node name="Livingroom" type="Area3D" parent="DropZones" unique_id=631522824 node_paths=PackedStringArray("level_manager")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.3298993, 0, 0)
+script = ExtResource("5_qoo52")
+accepted_types = Array[String](["couch", "coffee_table"])
+objective_type = Array[String](["couch", "coffee_table"])
+level_manager = NodePath("")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DropZones/Livingroom" unique_id=1911051114]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4171147, 0.7954712, -0.48205566)
+shape = SubResource("BoxShape3D_jy6ud")
+
+[node name="Backroom" type="Area3D" parent="DropZones" unique_id=1228764428 node_paths=PackedStringArray("level_manager")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -15.021136, 0, -0.8109224)
+script = ExtResource("5_qoo52")
+accepted_types = Array[String](["plant"])
+objective_type = Array[String](["plant"])
+level_manager = NodePath("")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DropZones/Backroom" unique_id=1345404386]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.021679401, 0.960022, 0.43593693)
+shape = SubResource("BoxShape3D_oh64b")

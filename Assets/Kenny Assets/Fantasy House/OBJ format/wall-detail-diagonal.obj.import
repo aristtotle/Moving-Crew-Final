@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://ppdwx2i3elns"
+path="res://.godot/imported/wall-detail-diagonal.obj-d765e8ddc313f122f50f5cd0c274bee4.mesh"
+
+[deps]
+
+files=["res://.godot/imported/wall-detail-diagonal.obj-d765e8ddc313f122f50f5cd0c274bee4.mesh"]
+
+source_file="res://Assets/Kenny Assets/Fantasy House/OBJ format/wall-detail-diagonal.obj"
+dest_files=["res://.godot/imported/wall-detail-diagonal.obj-d765e8ddc313f122f50f5cd0c274bee4.mesh", "res://.godot/imported/wall-detail-diagonal.obj-d765e8ddc313f122f50f5cd0c274bee4.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

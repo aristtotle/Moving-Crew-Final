@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://d1d3wmp17fcjp"
+path="res://.godot/imported/skewer-vegetables.obj-99d4e59b6a98da739e4de19927c16f36.mesh"
+
+[deps]
+
+files=["res://.godot/imported/skewer-vegetables.obj-99d4e59b6a98da739e4de19927c16f36.mesh"]
+
+source_file="res://Assets/Kenny Assets/Food/OBJ format/skewer-vegetables.obj"
+dest_files=["res://.godot/imported/skewer-vegetables.obj-99d4e59b6a98da739e4de19927c16f36.mesh", "res://.godot/imported/skewer-vegetables.obj-99d4e59b6a98da739e4de19927c16f36.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://brxx23xd1rmgl"
+path="res://.godot/imported/coaster-monorail-straight-skew-left-side.obj-ee52f7276d3f00e6808e42ade927557f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/coaster-monorail-straight-skew-left-side.obj-ee52f7276d3f00e6808e42ade927557f.mesh"]
+
+source_file="res://Assets/Kenny Assets/Coaster/OBJ format/coaster-monorail-straight-skew-left-side.obj"
+dest_files=["res://.godot/imported/coaster-monorail-straight-skew-left-side.obj-ee52f7276d3f00e6808e42ade927557f.mesh", "res://.godot/imported/coaster-monorail-straight-skew-left-side.obj-ee52f7276d3f00e6808e42ade927557f.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

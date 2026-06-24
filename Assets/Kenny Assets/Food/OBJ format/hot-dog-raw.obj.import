@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b8at4c14lxouc"
+path="res://.godot/imported/hot-dog-raw.obj-e7b2115356aaa8c875667909f591acda.mesh"
+
+[deps]
+
+files=["res://.godot/imported/hot-dog-raw.obj-e7b2115356aaa8c875667909f591acda.mesh"]
+
+source_file="res://Assets/Kenny Assets/Food/OBJ format/hot-dog-raw.obj"
+dest_files=["res://.godot/imported/hot-dog-raw.obj-e7b2115356aaa8c875667909f591acda.mesh", "res://.godot/imported/hot-dog-raw.obj-e7b2115356aaa8c875667909f591acda.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://14rbrbt42jl7"
+path="res://.godot/imported/tableRound.obj-c5fc0f9520fc857bce0e14f12539debd.mesh"
+
+[deps]
+
+files=["res://.godot/imported/tableRound.obj-c5fc0f9520fc857bce0e14f12539debd.mesh"]
+
+source_file="res://Assets/Objects/OBJ format/tableRound.obj"
+dest_files=["res://.godot/imported/tableRound.obj-c5fc0f9520fc857bce0e14f12539debd.mesh", "res://.godot/imported/tableRound.obj-c5fc0f9520fc857bce0e14f12539debd.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

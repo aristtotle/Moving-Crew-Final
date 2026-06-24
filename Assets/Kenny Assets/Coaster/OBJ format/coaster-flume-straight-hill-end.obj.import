@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cwudmcwj48h5e"
+path="res://.godot/imported/coaster-flume-straight-hill-end.obj-b5275fa841e58911406d39b7a46af537.mesh"
+
+[deps]
+
+files=["res://.godot/imported/coaster-flume-straight-hill-end.obj-b5275fa841e58911406d39b7a46af537.mesh"]
+
+source_file="res://Assets/Kenny Assets/Coaster/OBJ format/coaster-flume-straight-hill-end.obj"
+dest_files=["res://.godot/imported/coaster-flume-straight-hill-end.obj-b5275fa841e58911406d39b7a46af537.mesh", "res://.godot/imported/coaster-flume-straight-hill-end.obj-b5275fa841e58911406d39b7a46af537.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

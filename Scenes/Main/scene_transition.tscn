@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bj35mavy2s4m6"]
+
+[ext_resource type="Script" uid="uid://dn6qh7vjrrfsb" path="res://Scripts/Main/scene_transition.gd" id="1_5vukl"]
+
+[node name="SceneTransition" type="CanvasLayer" unique_id=1963939784]
+script = ExtResource("1_5vukl")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1345914124]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=765378190]

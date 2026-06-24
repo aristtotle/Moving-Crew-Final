@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://del1dl5hjey2"
+path="res://.godot/imported/coaster-steel-straight-hill-complete.obj-e66919d0450462f54f2f1a63c0c2a785.mesh"
+
+[deps]
+
+files=["res://.godot/imported/coaster-steel-straight-hill-complete.obj-e66919d0450462f54f2f1a63c0c2a785.mesh"]
+
+source_file="res://Assets/Kenny Assets/Coaster/OBJ format/coaster-steel-straight-hill-complete.obj"
+dest_files=["res://.godot/imported/coaster-steel-straight-hill-complete.obj-e66919d0450462f54f2f1a63c0c2a785.mesh", "res://.godot/imported/coaster-steel-straight-hill-complete.obj-e66919d0450462f54f2f1a63c0c2a785.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
